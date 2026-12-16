@@ -1,5 +1,6 @@
 __pycache__/
 *.pyc
 ~$*
+*.mp4
 frontend/node_modules/
 .pytest_cache/

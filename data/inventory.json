@@ -1,0 +1,544 @@
+{
+    "APP-01": {
+        "name": "Customer Portal",
+        "owner": "Digital Sales",
+        "runtime": "Node.js 20.x",
+        "framework": "Next.js 14",
+        "dependencies": [
+            "express@4.19.2",
+            "axios@1.6.8",
+            "dotenv@16.4.5"
+        ],
+        "database": {
+            "type": "PostgreSQL",
+            "version": "15.4",
+            "managed_cloud_supported": true
+        },
+        "security": {
+            "auth_standard": "OIDC / OAuth2",
+            "data_classification": "Internal",
+            "tls_version": "1.3",
+            "hardcoded_secrets": false
+        },
+        "infrastructure": {
+            "vcpu": 4,
+            "memory_gb": 8,
+            "instances": 2,
+            "db_storage_gb": 100,
+            "environment": "production"
+        }
+    },
+    "APP-02": {
+        "name": "Inventory Tracking API",
+        "owner": "Supply Chain",
+        "runtime": "Python 3.11",
+        "framework": "FastAPI",
+        "dependencies": [
+            "pydantic@2.6.4",
+            "sqlalchemy@2.0.28",
+            "alembic@1.13.1"
+        ],
+        "database": {
+            "type": "PostgreSQL",
+            "version": "16.1",
+            "managed_cloud_supported": true
+        },
+        "security": {
+            "auth_standard": "OAuth2 / JWT",
+            "data_classification": "Confidential",
+            "tls_version": "1.3",
+            "hardcoded_secrets": false
+        },
+        "infrastructure": {
+            "vcpu": 2,
+            "memory_gb": 8,
+            "instances": 3,
+            "db_storage_gb": 250,
+            "environment": "production"
+        }
+    },
+    "APP-03": {
+        "name": "Corporate Careers Board",
+        "owner": "Human Resources",
+        "runtime": "Go 1.22",
+        "framework": "Gin",
+        "dependencies": [
+            "gin-gonic/gin@v1.9.1",
+            "golang-jwt/jwt@v5.2.1"
+        ],
+        "database": {
+            "type": "MySQL",
+            "version": "8.0",
+            "managed_cloud_supported": true
+        },
+        "security": {
+            "auth_standard": "SAML 2.0",
+            "data_classification": "Public",
+            "tls_version": "1.2",
+            "hardcoded_secrets": false
+        },
+        "infrastructure": {
+            "vcpu": 2,
+            "memory_gb": 4,
+            "instances": 2,
+            "db_storage_gb": 50,
+            "environment": "production"
+        }
+    },
+    "APP-04": {
+        "name": "Billing Analytics Worker",
+        "owner": "Finance Operations",
+        "runtime": "Java 21",
+        "framework": "Spring Boot 3.2",
+        "dependencies": [
+            "spring-boot-starter-web@3.2.3",
+            "flyway-core@10.8.1"
+        ],
+        "database": {
+            "type": "PostgreSQL",
+            "version": "15.2",
+            "managed_cloud_supported": true
+        },
+        "security": {
+            "auth_standard": "mTLS",
+            "data_classification": "Restricted",
+            "tls_version": "1.3",
+            "hardcoded_secrets": false
+        },
+        "infrastructure": {
+            "vcpu": 8,
+            "memory_gb": 32,
+            "instances": 2,
+            "db_storage_gb": 500,
+            "environment": "production"
+        }
+    },
+    "APP-05": {
+        "name": "Legacy Claim Processor",
+        "owner": "Underwriting",
+        "runtime": "PHP 5.4",
+        "framework": "Custom Monolith",
+        "dependencies": [
+            "php-mcrypt@legacy",
+            "zend-framework@1.12"
+        ],
+        "database": {
+            "type": "Oracle Database",
+            "version": "9i",
+            "managed_cloud_supported": false
+        },
+        "security": {
+            "auth_standard": "NTLM / Basic Auth",
+            "data_classification": "Restricted",
+            "tls_version": "1.0",
+            "hardcoded_secrets": true
+        },
+        "infrastructure": {
+            "vcpu": 4,
+            "memory_gb": 16,
+            "instances": 2,
+            "db_storage_gb": 300,
+            "environment": "production"
+        }
+    },
+    "APP-06": {
+        "name": "Warehouse Dispatcher",
+        "owner": "Logistics",
+        "runtime": "Visual Basic .NET (.NET Framework 3.5)",
+        "framework": "ASP.NET WebForms",
+        "dependencies": [
+            "activex-com-bridge@2.1",
+            "msxml4@legacy"
+        ],
+        "database": {
+            "type": "Microsoft SQL Server",
+            "version": "2008 R2",
+            "managed_cloud_supported": false
+        },
+        "security": {
+            "auth_standard": "Kerberos (On-Prem Active Directory)",
+            "data_classification": "Internal",
+            "tls_version": "1.1",
+            "hardcoded_secrets": true
+        },
+        "infrastructure": {
+            "vcpu": 4,
+            "memory_gb": 16,
+            "instances": 1,
+            "db_storage_gb": 200,
+            "environment": "production"
+        }
+    },
+    "APP-07": {
+        "name": "Partner B2B Gateway",
+        "owner": "Partnerships",
+        "runtime": "Python 2.7",
+        "framework": "Django 1.8",
+        "dependencies": [
+            "pycrypto@2.6.1",
+            "fabric@1.14"
+        ],
+        "database": {
+            "type": "PostgreSQL",
+            "version": "9.4",
+            "managed_cloud_supported": false
+        },
+        "security": {
+            "auth_standard": "Static API Keys",
+            "data_classification": "Confidential",
+            "tls_version": "1.1",
+            "hardcoded_secrets": true
+        },
+        "infrastructure": {
+            "vcpu": 2,
+            "memory_gb": 8,
+            "instances": 2,
+            "db_storage_gb": 120,
+            "environment": "production"
+        }
+    },
+    "APP-08": {
+        "name": "Employee Survey Portal",
+        "owner": "People Operations",
+        "runtime": "Node.js 18.x",
+        "framework": "Express",
+        "dependencies": null,
+        "database": {
+            "type": "Unknown",
+            "version": null,
+            "managed_cloud_supported": null
+        },
+        "security": {
+            "auth_standard": "OIDC / OAuth2",
+            "data_classification": "Internal",
+            "tls_version": "1.2",
+            "hardcoded_secrets": false
+        },
+        "infrastructure": null
+    },
+    "APP-09": {
+        "name": "Document OCR Indexer",
+        "owner": "Legal Compliance",
+        "runtime": "Python 3.10",
+        "framework": "Flask",
+        "dependencies": [
+            "tesseract-ocr-binding",
+            "flask@2.2.5"
+        ],
+        "database": {
+            "type": "MongoDB",
+            "version": "6.0",
+            "managed_cloud_supported": true
+        },
+        "security": null,
+        "infrastructure": {
+            "vcpu": 8,
+            "memory_gb": 16,
+            "instances": 1,
+            "db_storage_gb": 150,
+            "environment": "staging"
+        }
+    },
+    "APP-10": {
+        "name": "Field Technician Scheduler",
+        "owner": "Operations",
+        "runtime": null,
+        "framework": null,
+        "dependencies": null,
+        "database": {
+            "type": "PostgreSQL",
+            "version": null,
+            "managed_cloud_supported": null
+        },
+        "security": {
+            "auth_standard": "Basic Auth",
+            "data_classification": null,
+            "tls_version": null,
+            "hardcoded_secrets": false
+        },
+        "infrastructure": {
+            "vcpu": 2,
+            "memory_gb": 4,
+            "instances": null,
+            "db_storage_gb": 40,
+            "environment": "production"
+        }
+    },
+    "APP-11": {
+        "name": "Notification Relay Service",
+        "owner": "Platform Engineering",
+        "runtime": "Python 3.10",
+        "framework": "FastAPI",
+        "dependencies": [
+            "httpx@0.27.0",
+            "pydantic@2.7.0",
+            "uvicorn@0.29.0"
+        ],
+        "database": {
+            "type": "PostgreSQL",
+            "version": "16.2",
+            "managed_cloud_supported": true
+        },
+        "security": {
+            "auth_standard": "OAuth2 / JWT",
+            "data_classification": "Internal",
+            "tls_version": "1.3",
+            "hardcoded_secrets": false
+        },
+        "infrastructure": {
+            "vcpu": 2,
+            "memory_gb": 4,
+            "instances": 2,
+            "db_storage_gb": 80,
+            "environment": "staging"
+        }
+    },
+    "APP-12": {
+        "name": "Edge Feature Flag Router",
+        "owner": "Core Infrastructure",
+        "runtime": "Go 1.22",
+        "framework": "Standard Library (net/http)",
+        "dependencies": [],
+        "database": {
+            "type": "MySQL",
+            "version": "8.0",
+            "managed_cloud_supported": true
+        },
+        "security": {
+            "auth_standard": "OIDC / OAuth2",
+            "data_classification": "Internal",
+            "tls_version": "1.3",
+            "hardcoded_secrets": false
+        },
+        "infrastructure": {
+            "vcpu": 1,
+            "memory_gb": 2,
+            "instances": 4,
+            "db_storage_gb": 20,
+            "environment": "production"
+        }
+    },
+    "APP-13": {
+        "name": "Treasury Reconciliation API",
+        "owner": "Corporate Treasury",
+        "runtime": "Java 21",
+        "framework": "Quarkus 3.8",
+        "dependencies": [
+            "quarkus-resteasy-reactive@3.8.2",
+            "flyway-core@10.10.0"
+        ],
+        "database": {
+            "type": "PostgreSQL",
+            "version": "15.6",
+            "managed_cloud_supported": true
+        },
+        "security": {
+            "auth_standard": "mTLS",
+            "data_classification": "Restricted",
+            "tls_version": "1.3",
+            "hardcoded_secrets": false
+        },
+        "infrastructure": {
+            "vcpu": 4,
+            "memory_gb": 16,
+            "instances": 3,
+            "db_storage_gb": 400,
+            "environment": "production"
+        }
+    },
+    "APP-14": {
+        "name": "Marketing Campaign CMS",
+        "owner": "Growth Marketing",
+        "runtime": "Node.js 14.x",
+        "framework": "Express 4.17",
+        "dependencies": [
+            "express@4.17.1",
+            "lodash@4.17.21"
+        ],
+        "database": {
+            "type": "PostgreSQL",
+            "version": "15.4",
+            "managed_cloud_supported": true
+        },
+        "security": {
+            "auth_standard": "OIDC / OAuth2",
+            "data_classification": "Public",
+            "tls_version": "1.2",
+            "hardcoded_secrets": false
+        },
+        "infrastructure": {
+            "vcpu": 2,
+            "memory_gb": 4,
+            "instances": 2,
+            "db_storage_gb": 100,
+            "environment": "production"
+        }
+    },
+    "APP-15": {
+        "name": "Vendor Invoice Signer",
+        "owner": "Accounts Payable",
+        "runtime": "Python 3.11",
+        "framework": "FastAPI",
+        "dependencies": [
+            "pycrypto@2.6.1",
+            "fastapi@0.110.0"
+        ],
+        "database": {
+            "type": "PostgreSQL",
+            "version": "16.0",
+            "managed_cloud_supported": true
+        },
+        "security": {
+            "auth_standard": "OAuth2 / JWT",
+            "data_classification": "Confidential",
+            "tls_version": "1.3",
+            "hardcoded_secrets": true
+        },
+        "infrastructure": {
+            "vcpu": 2,
+            "memory_gb": 8,
+            "instances": 2,
+            "db_storage_gb": 150,
+            "environment": "production"
+        }
+    },
+    "APP-16": {
+        "name": "Core Banking Ledger Adapter",
+        "owner": "Core Banking",
+        "runtime": "Java 21",
+        "framework": "Spring Boot 3.2",
+        "dependencies": [
+            "spring-boot-starter-web@3.2.3",
+            "micrometer-core@1.12.3"
+        ],
+        "database": {
+            "type": "IBM DB2",
+            "version": "10.5",
+            "managed_cloud_supported": false
+        },
+        "security": {
+            "auth_standard": "Basic Auth",
+            "data_classification": "Restricted",
+            "tls_version": "1.2",
+            "hardcoded_secrets": false
+        },
+        "infrastructure": {
+            "vcpu": 8,
+            "memory_gb": 32,
+            "instances": 2,
+            "db_storage_gb": 1000,
+            "environment": "production"
+        }
+    },
+    "APP-17": {
+        "name": "Supplier Webhook Dispatcher",
+        "owner": "Procurement",
+        "runtime": "Go 1.22",
+        "framework": "Gin",
+        "dependencies": [
+            "gin-gonic/gin@v1.9.1",
+            "stretchr/testify@v1.9.0"
+        ],
+        "database": {
+            "type": "MySQL",
+            "version": "8.0",
+            "managed_cloud_supported": true
+        },
+        "security": {
+            "auth_standard": "OAuth2 / JWT",
+            "data_classification": "Confidential",
+            "tls_version": "1.1",
+            "hardcoded_secrets": false
+        },
+        "infrastructure": {
+            "vcpu": 2,
+            "memory_gb": 4,
+            "instances": 2,
+            "db_storage_gb": 60,
+            "environment": "staging"
+        }
+    },
+    "APP-18": {
+        "name": "SSO Session Proxy",
+        "owner": "Identity & Access",
+        "runtime": "Node.js 20.x",
+        "framework": "Fastify",
+        "dependencies": [
+            "fastify@4.26.2",
+            "jose@5.2.3"
+        ],
+        "database": {
+            "type": "PostgreSQL",
+            "version": "15.5",
+            "managed_cloud_supported": true
+        },
+        "security": {
+            "auth_standard": null,
+            "data_classification": "Confidential",
+            "tls_version": "1.2",
+            "hardcoded_secrets": false
+        },
+        "infrastructure": {
+            "vcpu": 2,
+            "memory_gb": 4,
+            "instances": 2,
+            "db_storage_gb": 40,
+            "environment": "production"
+        }
+    },
+    "APP-19": {
+        "name": "Compliance Archive Search",
+        "owner": "Risk & Audit",
+        "runtime": "Python 3.11",
+        "framework": null,
+        "dependencies": [
+            "sqlalchemy@2.0.28",
+            "httpx@0.27.0"
+        ],
+        "database": {
+            "type": "PostgreSQL",
+            "version": null,
+            "managed_cloud_supported": true
+        },
+        "security": {
+            "auth_standard": "OAuth2 / JWT",
+            "data_classification": "Restricted",
+            "tls_version": "1.3",
+            "hardcoded_secrets": false
+        },
+        "infrastructure": {
+            "vcpu": 4,
+            "memory_gb": 16,
+            "instances": 2,
+            "db_storage_gb": 600,
+            "environment": "production"
+        }
+    },
+    "APP-20": {
+        "name": "Legacy Payroll Batch Runner",
+        "owner": "Payroll Operations",
+        "runtime": "Python 2.7",
+        "framework": "Celery 3.1",
+        "dependencies": [
+            "pycrypto@2.6.1"
+        ],
+        "database": {
+            "type": "PostgreSQL",
+            "version": "11.2",
+            "managed_cloud_supported": null
+        },
+        "security": {
+            "auth_standard": "Static API Keys",
+            "data_classification": "Restricted",
+            "tls_version": null,
+            "hardcoded_secrets": true
+        },
+        "infrastructure": {
+            "vcpu": 4,
+            "memory_gb": 8,
+            "instances": 1,
+            "db_storage_gb": null,
+            "environment": "production"
+        }
+    }
+}
