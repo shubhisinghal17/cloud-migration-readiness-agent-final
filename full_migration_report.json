@@ -1,0 +1,2628 @@
+[
+  {
+    "app_id": "APP-01",
+    "name": "Customer Portal",
+    "owner": "Digital Sales",
+    "summary": {
+      "app_id": "APP-01",
+      "finished": true,
+      "stop_reason": "success",
+      "assessment": {
+        "app_id": "APP-01",
+        "status": "READY_FOR_REVIEW",
+        "missing_or_unknown_fields": [],
+        "estimated_monthly_cost": 405.0,
+        "rationale": "All technical dimensions meet cloud compliance baselines. Estimated cloud run cost: $405.00/mo."
+      },
+      "cost_estimate": {
+        "estimate_type": "STANDARD",
+        "is_minimum_estimate": false,
+        "cost_note": "Standard estimate based on complete technical and sizing specifications.",
+        "environment": "production",
+        "env_multiplier": 1.25,
+        "compute_monthly_usd": 330.0,
+        "database_monthly_usd": 75.0,
+        "total_monthly_usd": 405.0,
+        "range_monthly_usd": [
+          344.25,
+          465.75
+        ],
+        "annual_usd": 4860.0,
+        "missing_cost_info": [],
+        "extra_infra_info_needed": [],
+        "used_floor_defaults": {}
+      },
+      "inspected_dimensions": [
+        "estimate_cloud_cost",
+        "inspect_app_overview",
+        "inspect_database",
+        "inspect_dependencies",
+        "inspect_security"
+      ]
+    },
+    "trace": [
+      {
+        "step": 1,
+        "raw_reply": "{\"action\": \"inspect_app_overview\", \"argument\": {\"app_id\": \"APP-01\"}}",
+        "action": "inspect_app_overview",
+        "argument": {
+          "app_id": "APP-01"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Runtime: Node.js 20.x, Framework: Next.js 14. Target runtime cloud support: True.",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 2,
+        "raw_reply": "{\"action\": \"inspect_dependencies\", \"argument\": {\"app_id\": \"APP-01\"}}",
+        "action": "inspect_dependencies",
+        "argument": {
+          "app_id": "APP-01"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Found 3 dependencies: ['express@4.19.2', 'axios@1.6.8', 'dotenv@16.4.5']. Blocked/legacy packages: [].",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 3,
+        "raw_reply": "{\"action\": \"inspect_database\", \"argument\": {\"app_id\": \"APP-01\"}}",
+        "action": "inspect_database",
+        "argument": {
+          "app_id": "APP-01"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Database: PostgreSQL v15.4. Direct managed cloud compatibility: True.",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 4,
+        "raw_reply": "{\"action\": \"inspect_security\", \"argument\": {\"app_id\": \"APP-01\"}}",
+        "action": "inspect_security",
+        "argument": {
+          "app_id": "APP-01"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Security specs: TLS=1.3, Auth=OIDC / OAuth2, SecretsClean=True. Issues: [].",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 5,
+        "raw_reply": "{\"action\": \"estimate_cloud_cost\", \"argument\": {\"app_id\": \"APP-01\"}}",
+        "action": "estimate_cloud_cost",
+        "argument": {
+          "app_id": "APP-01"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Estimated monthly cloud cost (production, 2x 4vCPU/8GB, 100GB DB): $405.00/mo (range $344.25-$465.75, compute=$330.00, db=$75.00, annual=$4860.00).",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 6,
+        "raw_reply": "{\"action\": \"declare_assessment\", \"argument\": {\"app_id\": \"APP-01\", \"status\": \"READY_FOR_REVIEW\", \"missing_or_unknown_fields\": [], \"estimated_monthly_cost\": 405.0, \"rationale\": \"All technical dimensions meet cloud compliance baselines. Estimated cloud run cost: $405.00/mo.\"}}",
+        "action": "declare_assessment",
+        "argument": {
+          "app_id": "APP-01",
+          "status": "READY_FOR_REVIEW",
+          "missing_or_unknown_fields": [],
+          "estimated_monthly_cost": 405.0,
+          "rationale": "All technical dimensions meet cloud compliance baselines. Estimated cloud run cost: $405.00/mo."
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Assessment verified and recorded.",
+        "check": "PASSED: All inspection gates completed and verified against ground truth.",
+        "status": "stop"
+      }
+    ]
+  },
+  {
+    "app_id": "APP-02",
+    "name": "Inventory Tracking API",
+    "owner": "Supply Chain",
+    "summary": {
+      "app_id": "APP-02",
+      "finished": true,
+      "stop_reason": "success",
+      "assessment": {
+        "app_id": "APP-02",
+        "status": "READY_FOR_REVIEW",
+        "missing_or_unknown_fields": [],
+        "estimated_monthly_cost": 418.12,
+        "rationale": "All technical dimensions meet cloud compliance baselines. Estimated cloud run cost: $418.12/mo."
+      },
+      "cost_estimate": {
+        "estimate_type": "STANDARD",
+        "is_minimum_estimate": false,
+        "cost_note": "Standard estimate based on complete technical and sizing specifications.",
+        "environment": "production",
+        "env_multiplier": 1.25,
+        "compute_monthly_usd": 315.0,
+        "database_monthly_usd": 103.12,
+        "total_monthly_usd": 418.12,
+        "range_monthly_usd": [
+          355.4,
+          480.84
+        ],
+        "annual_usd": 5017.44,
+        "missing_cost_info": [],
+        "extra_infra_info_needed": [],
+        "used_floor_defaults": {}
+      },
+      "inspected_dimensions": [
+        "estimate_cloud_cost",
+        "inspect_app_overview",
+        "inspect_database",
+        "inspect_dependencies",
+        "inspect_security"
+      ]
+    },
+    "trace": [
+      {
+        "step": 1,
+        "raw_reply": "{\"action\": \"inspect_app_overview\", \"argument\": {\"app_id\": \"APP-02\"}}",
+        "action": "inspect_app_overview",
+        "argument": {
+          "app_id": "APP-02"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Runtime: Python 3.11, Framework: FastAPI. Target runtime cloud support: True.",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 2,
+        "raw_reply": "{\"action\": \"inspect_dependencies\", \"argument\": {\"app_id\": \"APP-02\"}}",
+        "action": "inspect_dependencies",
+        "argument": {
+          "app_id": "APP-02"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Found 3 dependencies: ['pydantic@2.6.4', 'sqlalchemy@2.0.28', 'alembic@1.13.1']. Blocked/legacy packages: [].",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 3,
+        "raw_reply": "{\"action\": \"inspect_database\", \"argument\": {\"app_id\": \"APP-02\"}}",
+        "action": "inspect_database",
+        "argument": {
+          "app_id": "APP-02"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Database: PostgreSQL v16.1. Direct managed cloud compatibility: True.",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 4,
+        "raw_reply": "{\"action\": \"inspect_security\", \"argument\": {\"app_id\": \"APP-02\"}}",
+        "action": "inspect_security",
+        "argument": {
+          "app_id": "APP-02"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Security specs: TLS=1.3, Auth=OAuth2 / JWT, SecretsClean=True. Issues: [].",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 5,
+        "raw_reply": "{\"action\": \"estimate_cloud_cost\", \"argument\": {\"app_id\": \"APP-02\"}}",
+        "action": "estimate_cloud_cost",
+        "argument": {
+          "app_id": "APP-02"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Estimated monthly cloud cost (production, 3x 2vCPU/8GB, 250GB DB): $418.12/mo (range $355.40-$480.84, compute=$315.00, db=$103.12, annual=$5017.44).",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 6,
+        "raw_reply": "{\"action\": \"declare_assessment\", \"argument\": {\"app_id\": \"APP-02\", \"status\": \"READY_FOR_REVIEW\", \"missing_or_unknown_fields\": [], \"estimated_monthly_cost\": 418.12, \"rationale\": \"All technical dimensions meet cloud compliance baselines. Estimated cloud run cost: $418.12/mo.\"}}",
+        "action": "declare_assessment",
+        "argument": {
+          "app_id": "APP-02",
+          "status": "READY_FOR_REVIEW",
+          "missing_or_unknown_fields": [],
+          "estimated_monthly_cost": 418.12,
+          "rationale": "All technical dimensions meet cloud compliance baselines. Estimated cloud run cost: $418.12/mo."
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Assessment verified and recorded.",
+        "check": "PASSED: All inspection gates completed and verified against ground truth.",
+        "status": "stop"
+      }
+    ]
+  },
+  {
+    "app_id": "APP-03",
+    "name": "Corporate Careers Board",
+    "owner": "Human Resources",
+    "summary": {
+      "app_id": "APP-03",
+      "finished": true,
+      "stop_reason": "success",
+      "assessment": {
+        "app_id": "APP-03",
+        "status": "READY_FOR_REVIEW",
+        "missing_or_unknown_fields": [],
+        "estimated_monthly_cost": 224.38,
+        "rationale": "All technical dimensions meet cloud compliance baselines. Estimated cloud run cost: $224.38/mo."
+      },
+      "cost_estimate": {
+        "estimate_type": "STANDARD",
+        "is_minimum_estimate": false,
+        "cost_note": "Standard estimate based on complete technical and sizing specifications.",
+        "environment": "production",
+        "env_multiplier": 1.25,
+        "compute_monthly_usd": 165.0,
+        "database_monthly_usd": 59.38,
+        "total_monthly_usd": 224.38,
+        "range_monthly_usd": [
+          190.72,
+          258.04
+        ],
+        "annual_usd": 2692.56,
+        "missing_cost_info": [],
+        "extra_infra_info_needed": [],
+        "used_floor_defaults": {}
+      },
+      "inspected_dimensions": [
+        "estimate_cloud_cost",
+        "inspect_app_overview",
+        "inspect_database",
+        "inspect_dependencies",
+        "inspect_security"
+      ]
+    },
+    "trace": [
+      {
+        "step": 1,
+        "raw_reply": "{\"action\": \"inspect_app_overview\", \"argument\": {\"app_id\": \"APP-03\"}}",
+        "action": "inspect_app_overview",
+        "argument": {
+          "app_id": "APP-03"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Runtime: Go 1.22, Framework: Gin. Target runtime cloud support: True.",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 2,
+        "raw_reply": "{\"action\": \"inspect_dependencies\", \"argument\": {\"app_id\": \"APP-03\"}}",
+        "action": "inspect_dependencies",
+        "argument": {
+          "app_id": "APP-03"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Found 2 dependencies: ['gin-gonic/gin@v1.9.1', 'golang-jwt/jwt@v5.2.1']. Blocked/legacy packages: [].",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 3,
+        "raw_reply": "{\"action\": \"inspect_database\", \"argument\": {\"app_id\": \"APP-03\"}}",
+        "action": "inspect_database",
+        "argument": {
+          "app_id": "APP-03"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Database: MySQL v8.0. Direct managed cloud compatibility: True.",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 4,
+        "raw_reply": "{\"action\": \"inspect_security\", \"argument\": {\"app_id\": \"APP-03\"}}",
+        "action": "inspect_security",
+        "argument": {
+          "app_id": "APP-03"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Security specs: TLS=1.2, Auth=SAML 2.0, SecretsClean=True. Issues: [].",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 5,
+        "raw_reply": "{\"action\": \"estimate_cloud_cost\", \"argument\": {\"app_id\": \"APP-03\"}}",
+        "action": "estimate_cloud_cost",
+        "argument": {
+          "app_id": "APP-03"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Estimated monthly cloud cost (production, 2x 2vCPU/4GB, 50GB DB): $224.38/mo (range $190.72-$258.04, compute=$165.00, db=$59.38, annual=$2692.56).",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 6,
+        "raw_reply": "{\"action\": \"declare_assessment\", \"argument\": {\"app_id\": \"APP-03\", \"status\": \"READY_FOR_REVIEW\", \"missing_or_unknown_fields\": [], \"estimated_monthly_cost\": 224.38, \"rationale\": \"All technical dimensions meet cloud compliance baselines. Estimated cloud run cost: $224.38/mo.\"}}",
+        "action": "declare_assessment",
+        "argument": {
+          "app_id": "APP-03",
+          "status": "READY_FOR_REVIEW",
+          "missing_or_unknown_fields": [],
+          "estimated_monthly_cost": 224.38,
+          "rationale": "All technical dimensions meet cloud compliance baselines. Estimated cloud run cost: $224.38/mo."
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Assessment verified and recorded.",
+        "check": "PASSED: All inspection gates completed and verified against ground truth.",
+        "status": "stop"
+      }
+    ]
+  },
+  {
+    "app_id": "APP-04",
+    "name": "Billing Analytics Worker",
+    "owner": "Finance Operations",
+    "summary": {
+      "app_id": "APP-04",
+      "finished": true,
+      "stop_reason": "success",
+      "assessment": {
+        "app_id": "APP-04",
+        "status": "READY_FOR_REVIEW",
+        "missing_or_unknown_fields": [],
+        "estimated_monthly_cost": 990.0,
+        "rationale": "All technical dimensions meet cloud compliance baselines. Estimated cloud run cost: $990.00/mo."
+      },
+      "cost_estimate": {
+        "estimate_type": "STANDARD",
+        "is_minimum_estimate": false,
+        "cost_note": "Standard estimate based on complete technical and sizing specifications.",
+        "environment": "production",
+        "env_multiplier": 1.25,
+        "compute_monthly_usd": 840.0,
+        "database_monthly_usd": 150.0,
+        "total_monthly_usd": 990.0,
+        "range_monthly_usd": [
+          841.5,
+          1138.5
+        ],
+        "annual_usd": 11880.0,
+        "missing_cost_info": [],
+        "extra_infra_info_needed": [],
+        "used_floor_defaults": {}
+      },
+      "inspected_dimensions": [
+        "estimate_cloud_cost",
+        "inspect_app_overview",
+        "inspect_database",
+        "inspect_dependencies",
+        "inspect_security"
+      ]
+    },
+    "trace": [
+      {
+        "step": 1,
+        "raw_reply": "{\"action\": \"inspect_app_overview\", \"argument\": {\"app_id\": \"APP-04\"}}",
+        "action": "inspect_app_overview",
+        "argument": {
+          "app_id": "APP-04"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Runtime: Java 21, Framework: Spring Boot 3.2. Target runtime cloud support: True.",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 2,
+        "raw_reply": "{\"action\": \"inspect_dependencies\", \"argument\": {\"app_id\": \"APP-04\"}}",
+        "action": "inspect_dependencies",
+        "argument": {
+          "app_id": "APP-04"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Found 2 dependencies: ['spring-boot-starter-web@3.2.3', 'flyway-core@10.8.1']. Blocked/legacy packages: [].",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 3,
+        "raw_reply": "{\"action\": \"inspect_database\", \"argument\": {\"app_id\": \"APP-04\"}}",
+        "action": "inspect_database",
+        "argument": {
+          "app_id": "APP-04"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Database: PostgreSQL v15.2. Direct managed cloud compatibility: True.",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 4,
+        "raw_reply": "{\"action\": \"inspect_security\", \"argument\": {\"app_id\": \"APP-04\"}}",
+        "action": "inspect_security",
+        "argument": {
+          "app_id": "APP-04"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Security specs: TLS=1.3, Auth=mTLS, SecretsClean=True. Issues: [].",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 5,
+        "raw_reply": "{\"action\": \"estimate_cloud_cost\", \"argument\": {\"app_id\": \"APP-04\"}}",
+        "action": "estimate_cloud_cost",
+        "argument": {
+          "app_id": "APP-04"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Estimated monthly cloud cost (production, 2x 8vCPU/32GB, 500GB DB): $990.00/mo (range $841.50-$1138.50, compute=$840.00, db=$150.00, annual=$11880.00).",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 6,
+        "raw_reply": "{\"action\": \"declare_assessment\", \"argument\": {\"app_id\": \"APP-04\", \"status\": \"READY_FOR_REVIEW\", \"missing_or_unknown_fields\": [], \"estimated_monthly_cost\": 990.0, \"rationale\": \"All technical dimensions meet cloud compliance baselines. Estimated cloud run cost: $990.00/mo.\"}}",
+        "action": "declare_assessment",
+        "argument": {
+          "app_id": "APP-04",
+          "status": "READY_FOR_REVIEW",
+          "missing_or_unknown_fields": [],
+          "estimated_monthly_cost": 990.0,
+          "rationale": "All technical dimensions meet cloud compliance baselines. Estimated cloud run cost: $990.00/mo."
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Assessment verified and recorded.",
+        "check": "PASSED: All inspection gates completed and verified against ground truth.",
+        "status": "stop"
+      }
+    ]
+  },
+  {
+    "app_id": "APP-05",
+    "name": "Legacy Claim Processor",
+    "owner": "Underwriting",
+    "summary": {
+      "app_id": "APP-05",
+      "finished": true,
+      "stop_reason": "success",
+      "assessment": {
+        "app_id": "APP-05",
+        "status": "NOT_READY",
+        "missing_or_unknown_fields": [],
+        "estimated_monthly_cost": 751.25,
+        "rationale": "Blocked by compliance/compatibility issues: Unsupported runtime: PHP 5.4, Blocked dependencies: ['php-mcrypt@legacy'], Database not managed-cloud compatible: Oracle Database v9i, Insecure TLS version: 1.0, Legacy authentication: NTLM / Basic Auth, Hardcoded secrets detected. Minimum baseline cost: $751.25/mo (additional infrastructure details needed for real cost)."
+      },
+      "cost_estimate": {
+        "estimate_type": "MINIMUM_BASELINE",
+        "is_minimum_estimate": true,
+        "cost_note": "Minimum baseline cost \u2014 extra infrastructure details are needed to estimate the real migration cost.",
+        "environment": "production",
+        "env_multiplier": 1.25,
+        "compute_monthly_usd": 420.0,
+        "database_monthly_usd": 331.25,
+        "total_monthly_usd": 751.25,
+        "range_monthly_usd": [
+          638.56,
+          863.94
+        ],
+        "annual_usd": 9015.0,
+        "missing_cost_info": [],
+        "extra_infra_info_needed": [
+          "Target VM/container host architecture & extended-support OS licensing for legacy runtime",
+          "Specialized OS/COM host tier or refactoring staging infrastructure for blocked packages",
+          "Self-managed DB compute/IOPS sizing, commercial license (BYOL), HA replication & backup storage",
+          "Managed load balancer / TLS 1.2+ termination proxy tier & certificate infrastructure",
+          "Identity gateway / reverse proxy or Active Directory connector infrastructure",
+          "Cloud Secrets Manager / KMS vault tier & secret-rotation automation footprint"
+        ],
+        "used_floor_defaults": {}
+      },
+      "inspected_dimensions": [
+        "estimate_cloud_cost",
+        "inspect_app_overview",
+        "inspect_database",
+        "inspect_dependencies",
+        "inspect_security"
+      ]
+    },
+    "trace": [
+      {
+        "step": 1,
+        "raw_reply": "{\"action\": \"inspect_app_overview\", \"argument\": {\"app_id\": \"APP-05\"}}",
+        "action": "inspect_app_overview",
+        "argument": {
+          "app_id": "APP-05"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Runtime: PHP 5.4, Framework: Custom Monolith. Target runtime cloud support: False.",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 2,
+        "raw_reply": "{\"action\": \"inspect_dependencies\", \"argument\": {\"app_id\": \"APP-05\"}}",
+        "action": "inspect_dependencies",
+        "argument": {
+          "app_id": "APP-05"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Found 2 dependencies: ['php-mcrypt@legacy', 'zend-framework@1.12']. Blocked/legacy packages: ['php-mcrypt@legacy'].",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 3,
+        "raw_reply": "{\"action\": \"inspect_database\", \"argument\": {\"app_id\": \"APP-05\"}}",
+        "action": "inspect_database",
+        "argument": {
+          "app_id": "APP-05"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Database: Oracle Database v9i. Direct managed cloud compatibility: False.",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 4,
+        "raw_reply": "{\"action\": \"inspect_security\", \"argument\": {\"app_id\": \"APP-05\"}}",
+        "action": "inspect_security",
+        "argument": {
+          "app_id": "APP-05"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Security specs: TLS=1.0, Auth=NTLM / Basic Auth, SecretsClean=False. Issues: ['Insecure TLS version: 1.0', 'Legacy authentication protocol: NTLM / Basic Auth', 'Hardcoded secrets detected in repository'].",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 5,
+        "raw_reply": "{\"action\": \"estimate_cloud_cost\", \"argument\": {\"app_id\": \"APP-05\"}}",
+        "action": "estimate_cloud_cost",
+        "argument": {
+          "app_id": "APP-05"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Minimum baseline monthly cloud cost (production, 2x 4vCPU/16GB, 300GB DB): Min. $751.25/mo (compute=$420.00, db=$331.25, annual=$9015.00). Extra infrastructure info needed for real cost: Target VM/container host architecture & extended-support OS licensing for legacy runtime; Specialized OS/COM host tier or refactoring staging infrastructure for blocked packages; Self-managed DB compute/IOPS sizing, commercial license (BYOL), HA replication & backup storage; Managed load balancer / TLS 1.2+ termination proxy tier & certificate infrastructure; Identity gateway / reverse proxy or Active Directory connector infrastructure; Cloud Secrets Manager / KMS vault tier & secret-rotation automation footprint.",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 6,
+        "raw_reply": "{\"action\": \"declare_assessment\", \"argument\": {\"app_id\": \"APP-05\", \"status\": \"NOT_READY\", \"missing_or_unknown_fields\": [], \"estimated_monthly_cost\": 751.25, \"rationale\": \"Blocked by compliance/compatibility issues: Unsupported runtime: PHP 5.4, Blocked dependencies: ['php-mcrypt@legacy'], Database not managed-cloud compatible: Oracle Database v9i, Insecure TLS version: 1.0, Legacy authentication: NTLM / Basic Auth, Hardcoded secrets detected. Minimum baseline cost: $751.25/mo (additional infrastructure details needed for real cost).\"}}",
+        "action": "declare_assessment",
+        "argument": {
+          "app_id": "APP-05",
+          "status": "NOT_READY",
+          "missing_or_unknown_fields": [],
+          "estimated_monthly_cost": 751.25,
+          "rationale": "Blocked by compliance/compatibility issues: Unsupported runtime: PHP 5.4, Blocked dependencies: ['php-mcrypt@legacy'], Database not managed-cloud compatible: Oracle Database v9i, Insecure TLS version: 1.0, Legacy authentication: NTLM / Basic Auth, Hardcoded secrets detected. Minimum baseline cost: $751.25/mo (additional infrastructure details needed for real cost)."
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Assessment verified and recorded.",
+        "check": "PASSED: All inspection gates completed and verified against ground truth.",
+        "status": "stop"
+      }
+    ]
+  },
+  {
+    "app_id": "APP-06",
+    "name": "Warehouse Dispatcher",
+    "owner": "Logistics",
+    "summary": {
+      "app_id": "APP-06",
+      "finished": true,
+      "stop_reason": "success",
+      "assessment": {
+        "app_id": "APP-06",
+        "status": "NOT_READY",
+        "missing_or_unknown_fields": [],
+        "estimated_monthly_cost": 397.5,
+        "rationale": "Blocked by compliance/compatibility issues: Unsupported runtime: Visual Basic .NET (.NET Framework 3.5), Blocked dependencies: ['activex-com-bridge@2.1', 'msxml4@legacy'], Database not managed-cloud compatible: Microsoft SQL Server v2008 R2, Insecure TLS version: 1.1, Hardcoded secrets detected. Minimum baseline cost: $397.50/mo (additional infrastructure details needed for real cost)."
+      },
+      "cost_estimate": {
+        "estimate_type": "MINIMUM_BASELINE",
+        "is_minimum_estimate": true,
+        "cost_note": "Minimum baseline cost \u2014 extra infrastructure details are needed to estimate the real migration cost.",
+        "environment": "production",
+        "env_multiplier": 1.25,
+        "compute_monthly_usd": 210.0,
+        "database_monthly_usd": 187.5,
+        "total_monthly_usd": 397.5,
+        "range_monthly_usd": [
+          337.88,
+          457.12
+        ],
+        "annual_usd": 4770.0,
+        "missing_cost_info": [],
+        "extra_infra_info_needed": [
+          "Target VM/container host architecture & extended-support OS licensing for legacy runtime",
+          "Specialized OS/COM host tier or refactoring staging infrastructure for blocked packages",
+          "Self-managed DB compute/IOPS sizing, commercial license (BYOL), HA replication & backup storage",
+          "Managed load balancer / TLS 1.2+ termination proxy tier & certificate infrastructure",
+          "Cloud Secrets Manager / KMS vault tier & secret-rotation automation footprint"
+        ],
+        "used_floor_defaults": {}
+      },
+      "inspected_dimensions": [
+        "estimate_cloud_cost",
+        "inspect_app_overview",
+        "inspect_database",
+        "inspect_dependencies",
+        "inspect_security"
+      ]
+    },
+    "trace": [
+      {
+        "step": 1,
+        "raw_reply": "{\"action\": \"inspect_app_overview\", \"argument\": {\"app_id\": \"APP-06\"}}",
+        "action": "inspect_app_overview",
+        "argument": {
+          "app_id": "APP-06"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Runtime: Visual Basic .NET (.NET Framework 3.5), Framework: ASP.NET WebForms. Target runtime cloud support: False.",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 2,
+        "raw_reply": "{\"action\": \"inspect_dependencies\", \"argument\": {\"app_id\": \"APP-06\"}}",
+        "action": "inspect_dependencies",
+        "argument": {
+          "app_id": "APP-06"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Found 2 dependencies: ['activex-com-bridge@2.1', 'msxml4@legacy']. Blocked/legacy packages: ['activex-com-bridge@2.1', 'msxml4@legacy'].",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 3,
+        "raw_reply": "{\"action\": \"inspect_database\", \"argument\": {\"app_id\": \"APP-06\"}}",
+        "action": "inspect_database",
+        "argument": {
+          "app_id": "APP-06"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Database: Microsoft SQL Server v2008 R2. Direct managed cloud compatibility: False.",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 4,
+        "raw_reply": "{\"action\": \"inspect_security\", \"argument\": {\"app_id\": \"APP-06\"}}",
+        "action": "inspect_security",
+        "argument": {
+          "app_id": "APP-06"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Security specs: TLS=1.1, Auth=Kerberos (On-Prem Active Directory), SecretsClean=False. Issues: ['Insecure TLS version: 1.1', 'Hardcoded secrets detected in repository'].",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 5,
+        "raw_reply": "{\"action\": \"estimate_cloud_cost\", \"argument\": {\"app_id\": \"APP-06\"}}",
+        "action": "estimate_cloud_cost",
+        "argument": {
+          "app_id": "APP-06"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Minimum baseline monthly cloud cost (production, 1x 4vCPU/16GB, 200GB DB): Min. $397.50/mo (compute=$210.00, db=$187.50, annual=$4770.00). Extra infrastructure info needed for real cost: Target VM/container host architecture & extended-support OS licensing for legacy runtime; Specialized OS/COM host tier or refactoring staging infrastructure for blocked packages; Self-managed DB compute/IOPS sizing, commercial license (BYOL), HA replication & backup storage; Managed load balancer / TLS 1.2+ termination proxy tier & certificate infrastructure; Cloud Secrets Manager / KMS vault tier & secret-rotation automation footprint.",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 6,
+        "raw_reply": "{\"action\": \"declare_assessment\", \"argument\": {\"app_id\": \"APP-06\", \"status\": \"NOT_READY\", \"missing_or_unknown_fields\": [], \"estimated_monthly_cost\": 397.5, \"rationale\": \"Blocked by compliance/compatibility issues: Unsupported runtime: Visual Basic .NET (.NET Framework 3.5), Blocked dependencies: ['activex-com-bridge@2.1', 'msxml4@legacy'], Database not managed-cloud compatible: Microsoft SQL Server v2008 R2, Insecure TLS version: 1.1, Hardcoded secrets detected. Minimum baseline cost: $397.50/mo (additional infrastructure details needed for real cost).\"}}",
+        "action": "declare_assessment",
+        "argument": {
+          "app_id": "APP-06",
+          "status": "NOT_READY",
+          "missing_or_unknown_fields": [],
+          "estimated_monthly_cost": 397.5,
+          "rationale": "Blocked by compliance/compatibility issues: Unsupported runtime: Visual Basic .NET (.NET Framework 3.5), Blocked dependencies: ['activex-com-bridge@2.1', 'msxml4@legacy'], Database not managed-cloud compatible: Microsoft SQL Server v2008 R2, Insecure TLS version: 1.1, Hardcoded secrets detected. Minimum baseline cost: $397.50/mo (additional infrastructure details needed for real cost)."
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Assessment verified and recorded.",
+        "check": "PASSED: All inspection gates completed and verified against ground truth.",
+        "status": "stop"
+      }
+    ]
+  },
+  {
+    "app_id": "APP-07",
+    "name": "Partner B2B Gateway",
+    "owner": "Partnerships",
+    "summary": {
+      "app_id": "APP-07",
+      "finished": true,
+      "stop_reason": "success",
+      "assessment": {
+        "app_id": "APP-07",
+        "status": "NOT_READY",
+        "missing_or_unknown_fields": [],
+        "estimated_monthly_cost": 288.75,
+        "rationale": "Blocked by compliance/compatibility issues: Unsupported runtime: Python 2.7, Blocked dependencies: ['pycrypto@2.6.1'], Database not managed-cloud compatible: PostgreSQL v9.4, Insecure TLS version: 1.1, Hardcoded secrets detected. Minimum baseline cost: $288.75/mo (additional infrastructure details needed for real cost)."
+      },
+      "cost_estimate": {
+        "estimate_type": "MINIMUM_BASELINE",
+        "is_minimum_estimate": true,
+        "cost_note": "Minimum baseline cost \u2014 extra infrastructure details are needed to estimate the real migration cost.",
+        "environment": "production",
+        "env_multiplier": 1.25,
+        "compute_monthly_usd": 210.0,
+        "database_monthly_usd": 78.75,
+        "total_monthly_usd": 288.75,
+        "range_monthly_usd": [
+          245.44,
+          332.06
+        ],
+        "annual_usd": 3465.0,
+        "missing_cost_info": [],
+        "extra_infra_info_needed": [
+          "Target VM/container host architecture & extended-support OS licensing for legacy runtime",
+          "Specialized OS/COM host tier or refactoring staging infrastructure for blocked packages",
+          "Self-managed DB compute/IOPS sizing, commercial license (BYOL), HA replication & backup storage",
+          "Managed load balancer / TLS 1.2+ termination proxy tier & certificate infrastructure",
+          "Cloud Secrets Manager / KMS vault tier & secret-rotation automation footprint"
+        ],
+        "used_floor_defaults": {}
+      },
+      "inspected_dimensions": [
+        "estimate_cloud_cost",
+        "inspect_app_overview",
+        "inspect_database",
+        "inspect_dependencies",
+        "inspect_security"
+      ]
+    },
+    "trace": [
+      {
+        "step": 1,
+        "raw_reply": "{\"action\": \"inspect_app_overview\", \"argument\": {\"app_id\": \"APP-07\"}}",
+        "action": "inspect_app_overview",
+        "argument": {
+          "app_id": "APP-07"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Runtime: Python 2.7, Framework: Django 1.8. Target runtime cloud support: False.",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 2,
+        "raw_reply": "{\"action\": \"inspect_dependencies\", \"argument\": {\"app_id\": \"APP-07\"}}",
+        "action": "inspect_dependencies",
+        "argument": {
+          "app_id": "APP-07"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Found 2 dependencies: ['pycrypto@2.6.1', 'fabric@1.14']. Blocked/legacy packages: ['pycrypto@2.6.1'].",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 3,
+        "raw_reply": "{\"action\": \"inspect_database\", \"argument\": {\"app_id\": \"APP-07\"}}",
+        "action": "inspect_database",
+        "argument": {
+          "app_id": "APP-07"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Database: PostgreSQL v9.4. Direct managed cloud compatibility: False.",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 4,
+        "raw_reply": "{\"action\": \"inspect_security\", \"argument\": {\"app_id\": \"APP-07\"}}",
+        "action": "inspect_security",
+        "argument": {
+          "app_id": "APP-07"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Security specs: TLS=1.1, Auth=Static API Keys, SecretsClean=False. Issues: ['Insecure TLS version: 1.1', 'Hardcoded secrets detected in repository'].",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 5,
+        "raw_reply": "{\"action\": \"estimate_cloud_cost\", \"argument\": {\"app_id\": \"APP-07\"}}",
+        "action": "estimate_cloud_cost",
+        "argument": {
+          "app_id": "APP-07"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Minimum baseline monthly cloud cost (production, 2x 2vCPU/8GB, 120GB DB): Min. $288.75/mo (compute=$210.00, db=$78.75, annual=$3465.00). Extra infrastructure info needed for real cost: Target VM/container host architecture & extended-support OS licensing for legacy runtime; Specialized OS/COM host tier or refactoring staging infrastructure for blocked packages; Self-managed DB compute/IOPS sizing, commercial license (BYOL), HA replication & backup storage; Managed load balancer / TLS 1.2+ termination proxy tier & certificate infrastructure; Cloud Secrets Manager / KMS vault tier & secret-rotation automation footprint.",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 6,
+        "raw_reply": "{\"action\": \"declare_assessment\", \"argument\": {\"app_id\": \"APP-07\", \"status\": \"NOT_READY\", \"missing_or_unknown_fields\": [], \"estimated_monthly_cost\": 288.75, \"rationale\": \"Blocked by compliance/compatibility issues: Unsupported runtime: Python 2.7, Blocked dependencies: ['pycrypto@2.6.1'], Database not managed-cloud compatible: PostgreSQL v9.4, Insecure TLS version: 1.1, Hardcoded secrets detected. Minimum baseline cost: $288.75/mo (additional infrastructure details needed for real cost).\"}}",
+        "action": "declare_assessment",
+        "argument": {
+          "app_id": "APP-07",
+          "status": "NOT_READY",
+          "missing_or_unknown_fields": [],
+          "estimated_monthly_cost": 288.75,
+          "rationale": "Blocked by compliance/compatibility issues: Unsupported runtime: Python 2.7, Blocked dependencies: ['pycrypto@2.6.1'], Database not managed-cloud compatible: PostgreSQL v9.4, Insecure TLS version: 1.1, Hardcoded secrets detected. Minimum baseline cost: $288.75/mo (additional infrastructure details needed for real cost)."
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Assessment verified and recorded.",
+        "check": "PASSED: All inspection gates completed and verified against ground truth.",
+        "status": "stop"
+      }
+    ]
+  },
+  {
+    "app_id": "APP-08",
+    "name": "Employee Survey Portal",
+    "owner": "People Operations",
+    "summary": {
+      "app_id": "APP-08",
+      "finished": true,
+      "stop_reason": "success",
+      "assessment": {
+        "app_id": "APP-08",
+        "status": "NEEDS_MORE_INFO",
+        "missing_or_unknown_fields": [
+          "dependencies",
+          "database.type",
+          "database.version",
+          "database.managed_cloud_supported"
+        ],
+        "estimated_monthly_cost": 95.0,
+        "rationale": "Missing or unknown metadata: dependencies, database.type, database.version, database.managed_cloud_supported. Minimum estimated cost: $95.00/mo (could change once missing data is provided)."
+      },
+      "cost_estimate": {
+        "estimate_type": "MINIMUM_ESTIMATE",
+        "is_minimum_estimate": true,
+        "cost_note": "Minimum estimated cost \u2014 could change once missing information is provided.",
+        "environment": "production",
+        "env_multiplier": 1.25,
+        "compute_monthly_usd": 41.25,
+        "database_monthly_usd": 53.75,
+        "total_monthly_usd": 95.0,
+        "range_monthly_usd": [
+          80.75,
+          109.25
+        ],
+        "annual_usd": 1140.0,
+        "missing_cost_info": [
+          "Full infrastructure sizing (vCPU, memory, instance count, DB storage, environment)",
+          "Database engine type (determines managed DB base pricing)",
+          "Database version & managed-cloud eligibility (managed vs. self-hosted cost)",
+          "Dependency manifest (flags legacy OS/runtime overhead)"
+        ],
+        "extra_infra_info_needed": [],
+        "used_floor_defaults": {
+          "vcpu": 1.0,
+          "memory_gb": 2.0,
+          "instances": 1,
+          "db_storage_gb": 20.0,
+          "environment": "production",
+          "database.type": "min_db_base ($40)"
+        }
+      },
+      "inspected_dimensions": [
+        "estimate_cloud_cost",
+        "inspect_app_overview",
+        "inspect_database",
+        "inspect_dependencies",
+        "inspect_security"
+      ]
+    },
+    "trace": [
+      {
+        "step": 1,
+        "raw_reply": "{\"action\": \"inspect_app_overview\", \"argument\": {\"app_id\": \"APP-08\"}}",
+        "action": "inspect_app_overview",
+        "argument": {
+          "app_id": "APP-08"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Runtime: Node.js 18.x, Framework: Express. Target runtime cloud support: True.",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 2,
+        "raw_reply": "{\"action\": \"inspect_dependencies\", \"argument\": {\"app_id\": \"APP-08\"}}",
+        "action": "inspect_dependencies",
+        "argument": {
+          "app_id": "APP-08"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "CRITICAL: Dependency list is NULL or manifest not recorded in inventory.",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 3,
+        "raw_reply": "{\"action\": \"inspect_database\", \"argument\": {\"app_id\": \"APP-08\"}}",
+        "action": "inspect_database",
+        "argument": {
+          "app_id": "APP-08"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Database configuration is unknown or lacks version/managed service support flags.",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 4,
+        "raw_reply": "{\"action\": \"inspect_security\", \"argument\": {\"app_id\": \"APP-08\"}}",
+        "action": "inspect_security",
+        "argument": {
+          "app_id": "APP-08"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Security specs: TLS=1.2, Auth=OIDC / OAuth2, SecretsClean=True. Issues: [].",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 5,
+        "raw_reply": "{\"action\": \"estimate_cloud_cost\", \"argument\": {\"app_id\": \"APP-08\"}}",
+        "action": "estimate_cloud_cost",
+        "argument": {
+          "app_id": "APP-08"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Minimum estimated monthly cloud cost (production, 1x 1vCPU/2GB, 20GB DB): Min. $95.00/mo (subject to change; compute=$41.25, db=$53.75, annual=$1140.00). Missing info to refine cost: Full infrastructure sizing (vCPU, memory, instance count, DB storage, environment); Database engine type (determines managed DB base pricing); Database version & managed-cloud eligibility (managed vs. self-hosted cost); Dependency manifest (flags legacy OS/runtime overhead).",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 6,
+        "raw_reply": "{\"action\": \"declare_assessment\", \"argument\": {\"app_id\": \"APP-08\", \"status\": \"NEEDS_MORE_INFO\", \"missing_or_unknown_fields\": [\"dependencies\", \"database.type\", \"database.version\", \"database.managed_cloud_supported\"], \"estimated_monthly_cost\": 95.0, \"rationale\": \"Missing or unknown metadata: dependencies, database.type, database.version, database.managed_cloud_supported. Minimum estimated cost: $95.00/mo (could change once missing data is provided).\"}}",
+        "action": "declare_assessment",
+        "argument": {
+          "app_id": "APP-08",
+          "status": "NEEDS_MORE_INFO",
+          "missing_or_unknown_fields": [
+            "dependencies",
+            "database.type",
+            "database.version",
+            "database.managed_cloud_supported"
+          ],
+          "estimated_monthly_cost": 95.0,
+          "rationale": "Missing or unknown metadata: dependencies, database.type, database.version, database.managed_cloud_supported. Minimum estimated cost: $95.00/mo (could change once missing data is provided)."
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Assessment verified and recorded.",
+        "check": "PASSED: All inspection gates completed and verified against ground truth.",
+        "status": "stop"
+      }
+    ]
+  },
+  {
+    "app_id": "APP-09",
+    "name": "Document OCR Indexer",
+    "owner": "Legal Compliance",
+    "summary": {
+      "app_id": "APP-09",
+      "finished": true,
+      "stop_reason": "success",
+      "assessment": {
+        "app_id": "APP-09",
+        "status": "NEEDS_MORE_INFO",
+        "missing_or_unknown_fields": [
+          "security"
+        ],
+        "estimated_monthly_cost": 341.5,
+        "rationale": "Missing or unknown metadata: security. Minimum estimated cost: $341.50/mo (could change once missing data is provided)."
+      },
+      "cost_estimate": {
+        "estimate_type": "MINIMUM_ESTIMATE",
+        "is_minimum_estimate": true,
+        "cost_note": "Minimum estimated cost \u2014 could change once missing information is provided.",
+        "environment": "staging",
+        "env_multiplier": 1.0,
+        "compute_monthly_usd": 264.0,
+        "database_monthly_usd": 77.5,
+        "total_monthly_usd": 341.5,
+        "range_monthly_usd": [
+          290.27,
+          392.72
+        ],
+        "annual_usd": 4098.0,
+        "missing_cost_info": [
+          "Security profile (security \u2014 affects KMS, WAF/TLS proxy, and IAM costs)"
+        ],
+        "extra_infra_info_needed": [],
+        "used_floor_defaults": {}
+      },
+      "inspected_dimensions": [
+        "estimate_cloud_cost",
+        "inspect_app_overview",
+        "inspect_database",
+        "inspect_dependencies",
+        "inspect_security"
+      ]
+    },
+    "trace": [
+      {
+        "step": 1,
+        "raw_reply": "{\"action\": \"inspect_app_overview\", \"argument\": {\"app_id\": \"APP-09\"}}",
+        "action": "inspect_app_overview",
+        "argument": {
+          "app_id": "APP-09"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Runtime: Python 3.10, Framework: Flask. Target runtime cloud support: True.",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 2,
+        "raw_reply": "{\"action\": \"inspect_dependencies\", \"argument\": {\"app_id\": \"APP-09\"}}",
+        "action": "inspect_dependencies",
+        "argument": {
+          "app_id": "APP-09"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Found 2 dependencies: ['tesseract-ocr-binding', 'flask@2.2.5']. Blocked/legacy packages: [].",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 3,
+        "raw_reply": "{\"action\": \"inspect_database\", \"argument\": {\"app_id\": \"APP-09\"}}",
+        "action": "inspect_database",
+        "argument": {
+          "app_id": "APP-09"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Database: MongoDB v6.0. Direct managed cloud compatibility: True.",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 4,
+        "raw_reply": "{\"action\": \"inspect_security\", \"argument\": {\"app_id\": \"APP-09\"}}",
+        "action": "inspect_security",
+        "argument": {
+          "app_id": "APP-09"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "CRITICAL: Security profile is completely undocumented in inventory.",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 5,
+        "raw_reply": "{\"action\": \"estimate_cloud_cost\", \"argument\": {\"app_id\": \"APP-09\"}}",
+        "action": "estimate_cloud_cost",
+        "argument": {
+          "app_id": "APP-09"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Minimum estimated monthly cloud cost (staging, 1x 8vCPU/16GB, 150GB DB): Min. $341.50/mo (subject to change; compute=$264.00, db=$77.50, annual=$4098.00). Missing info to refine cost: Security profile (security \u2014 affects KMS, WAF/TLS proxy, and IAM costs).",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 6,
+        "raw_reply": "{\"action\": \"declare_assessment\", \"argument\": {\"app_id\": \"APP-09\", \"status\": \"NEEDS_MORE_INFO\", \"missing_or_unknown_fields\": [\"security\"], \"estimated_monthly_cost\": 341.5, \"rationale\": \"Missing or unknown metadata: security. Minimum estimated cost: $341.50/mo (could change once missing data is provided).\"}}",
+        "action": "declare_assessment",
+        "argument": {
+          "app_id": "APP-09",
+          "status": "NEEDS_MORE_INFO",
+          "missing_or_unknown_fields": [
+            "security"
+          ],
+          "estimated_monthly_cost": 341.5,
+          "rationale": "Missing or unknown metadata: security. Minimum estimated cost: $341.50/mo (could change once missing data is provided)."
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Assessment verified and recorded.",
+        "check": "PASSED: All inspection gates completed and verified against ground truth.",
+        "status": "stop"
+      }
+    ]
+  },
+  {
+    "app_id": "APP-10",
+    "name": "Field Technician Scheduler",
+    "owner": "Operations",
+    "summary": {
+      "app_id": "APP-10",
+      "finished": true,
+      "stop_reason": "success",
+      "assessment": {
+        "app_id": "APP-10",
+        "status": "NEEDS_MORE_INFO",
+        "missing_or_unknown_fields": [
+          "runtime",
+          "framework",
+          "dependencies",
+          "database.version",
+          "database.managed_cloud_supported",
+          "security.tls_version"
+        ],
+        "estimated_monthly_cost": 146.25,
+        "rationale": "Missing or unknown metadata: runtime, framework, dependencies, database.version, database.managed_cloud_supported, security.tls_version. Detected blockers also require attention: Legacy authentication: Basic Auth. Minimum estimated cost: $146.25/mo (could change once missing data is provided)."
+      },
+      "cost_estimate": {
+        "estimate_type": "MINIMUM_ESTIMATE",
+        "is_minimum_estimate": true,
+        "cost_note": "Minimum estimated cost \u2014 could change once missing information is provided.",
+        "environment": "production",
+        "env_multiplier": 1.25,
+        "compute_monthly_usd": 82.5,
+        "database_monthly_usd": 63.75,
+        "total_monthly_usd": 146.25,
+        "range_monthly_usd": [
+          124.31,
+          168.19
+        ],
+        "annual_usd": 1755.0,
+        "missing_cost_info": [
+          "Infrastructure sizing: instance count",
+          "Database version & managed-cloud eligibility (managed vs. self-hosted cost)",
+          "Runtime/framework specification (affects compute/container sizing)",
+          "Dependency manifest (flags legacy OS/runtime overhead)",
+          "Security profile (security.tls_version \u2014 affects KMS, WAF/TLS proxy, and IAM costs)"
+        ],
+        "extra_infra_info_needed": [],
+        "used_floor_defaults": {
+          "instances": 1
+        }
+      },
+      "inspected_dimensions": [
+        "estimate_cloud_cost",
+        "inspect_app_overview",
+        "inspect_database",
+        "inspect_dependencies",
+        "inspect_security"
+      ]
+    },
+    "trace": [
+      {
+        "step": 1,
+        "raw_reply": "{\"action\": \"inspect_app_overview\", \"argument\": {\"app_id\": \"APP-10\"}}",
+        "action": "inspect_app_overview",
+        "argument": {
+          "app_id": "APP-10"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Record exists but runtime specifications are incomplete: runtime=None, framework=None.",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 2,
+        "raw_reply": "{\"action\": \"inspect_dependencies\", \"argument\": {\"app_id\": \"APP-10\"}}",
+        "action": "inspect_dependencies",
+        "argument": {
+          "app_id": "APP-10"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "CRITICAL: Dependency list is NULL or manifest not recorded in inventory.",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 3,
+        "raw_reply": "{\"action\": \"inspect_database\", \"argument\": {\"app_id\": \"APP-10\"}}",
+        "action": "inspect_database",
+        "argument": {
+          "app_id": "APP-10"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Database configuration is unknown or lacks version/managed service support flags.",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 4,
+        "raw_reply": "{\"action\": \"inspect_security\", \"argument\": {\"app_id\": \"APP-10\"}}",
+        "action": "inspect_security",
+        "argument": {
+          "app_id": "APP-10"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Security specs partially missing: ['tls_version']. Detected issues: ['Legacy authentication protocol: Basic Auth'].",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 5,
+        "raw_reply": "{\"action\": \"estimate_cloud_cost\", \"argument\": {\"app_id\": \"APP-10\"}}",
+        "action": "estimate_cloud_cost",
+        "argument": {
+          "app_id": "APP-10"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Minimum estimated monthly cloud cost (production, 1x 2vCPU/4GB, 40GB DB): Min. $146.25/mo (subject to change; compute=$82.50, db=$63.75, annual=$1755.00). Missing info to refine cost: Infrastructure sizing: instance count; Database version & managed-cloud eligibility (managed vs. self-hosted cost); Runtime/framework specification (affects compute/container sizing); Dependency manifest (flags legacy OS/runtime overhead); Security profile (security.tls_version \u2014 affects KMS, WAF/TLS proxy, and IAM costs).",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 6,
+        "raw_reply": "{\"action\": \"declare_assessment\", \"argument\": {\"app_id\": \"APP-10\", \"status\": \"NEEDS_MORE_INFO\", \"missing_or_unknown_fields\": [\"runtime\", \"framework\", \"dependencies\", \"database.version\", \"database.managed_cloud_supported\", \"security.tls_version\"], \"estimated_monthly_cost\": 146.25, \"rationale\": \"Missing or unknown metadata: runtime, framework, dependencies, database.version, database.managed_cloud_supported, security.tls_version. Detected blockers also require attention: Legacy authentication: Basic Auth. Minimum estimated cost: $146.25/mo (could change once missing data is provided).\"}}",
+        "action": "declare_assessment",
+        "argument": {
+          "app_id": "APP-10",
+          "status": "NEEDS_MORE_INFO",
+          "missing_or_unknown_fields": [
+            "runtime",
+            "framework",
+            "dependencies",
+            "database.version",
+            "database.managed_cloud_supported",
+            "security.tls_version"
+          ],
+          "estimated_monthly_cost": 146.25,
+          "rationale": "Missing or unknown metadata: runtime, framework, dependencies, database.version, database.managed_cloud_supported, security.tls_version. Detected blockers also require attention: Legacy authentication: Basic Auth. Minimum estimated cost: $146.25/mo (could change once missing data is provided)."
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Assessment verified and recorded.",
+        "check": "PASSED: All inspection gates completed and verified against ground truth.",
+        "status": "stop"
+      }
+    ]
+  },
+  {
+    "app_id": "APP-11",
+    "name": "Notification Relay Service",
+    "owner": "Platform Engineering",
+    "summary": {
+      "app_id": "APP-11",
+      "finished": true,
+      "stop_reason": "success",
+      "assessment": {
+        "app_id": "APP-11",
+        "status": "READY_FOR_REVIEW",
+        "missing_or_unknown_fields": [],
+        "estimated_monthly_cost": 189.0,
+        "rationale": "All technical dimensions meet cloud compliance baselines. Estimated cloud run cost: $189.00/mo."
+      },
+      "cost_estimate": {
+        "estimate_type": "STANDARD",
+        "is_minimum_estimate": false,
+        "cost_note": "Standard estimate based on complete technical and sizing specifications.",
+        "environment": "staging",
+        "env_multiplier": 1.0,
+        "compute_monthly_usd": 132.0,
+        "database_monthly_usd": 57.0,
+        "total_monthly_usd": 189.0,
+        "range_monthly_usd": [
+          160.65,
+          217.35
+        ],
+        "annual_usd": 2268.0,
+        "missing_cost_info": [],
+        "extra_infra_info_needed": [],
+        "used_floor_defaults": {}
+      },
+      "inspected_dimensions": [
+        "estimate_cloud_cost",
+        "inspect_app_overview",
+        "inspect_database",
+        "inspect_dependencies",
+        "inspect_security"
+      ]
+    },
+    "trace": [
+      {
+        "step": 1,
+        "raw_reply": "{\"action\": \"inspect_app_overview\", \"argument\": {\"app_id\": \"APP-11\"}}",
+        "action": "inspect_app_overview",
+        "argument": {
+          "app_id": "APP-11"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Runtime: Python 3.10, Framework: FastAPI. Target runtime cloud support: True.",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 2,
+        "raw_reply": "{\"action\": \"inspect_dependencies\", \"argument\": {\"app_id\": \"APP-11\"}}",
+        "action": "inspect_dependencies",
+        "argument": {
+          "app_id": "APP-11"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Found 3 dependencies: ['httpx@0.27.0', 'pydantic@2.7.0', 'uvicorn@0.29.0']. Blocked/legacy packages: [].",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 3,
+        "raw_reply": "{\"action\": \"inspect_database\", \"argument\": {\"app_id\": \"APP-11\"}}",
+        "action": "inspect_database",
+        "argument": {
+          "app_id": "APP-11"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Database: PostgreSQL v16.2. Direct managed cloud compatibility: True.",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 4,
+        "raw_reply": "{\"action\": \"inspect_security\", \"argument\": {\"app_id\": \"APP-11\"}}",
+        "action": "inspect_security",
+        "argument": {
+          "app_id": "APP-11"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Security specs: TLS=1.3, Auth=OAuth2 / JWT, SecretsClean=True. Issues: [].",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 5,
+        "raw_reply": "{\"action\": \"estimate_cloud_cost\", \"argument\": {\"app_id\": \"APP-11\"}}",
+        "action": "estimate_cloud_cost",
+        "argument": {
+          "app_id": "APP-11"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Estimated monthly cloud cost (staging, 2x 2vCPU/4GB, 80GB DB): $189.00/mo (range $160.65-$217.35, compute=$132.00, db=$57.00, annual=$2268.00).",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 6,
+        "raw_reply": "{\"action\": \"declare_assessment\", \"argument\": {\"app_id\": \"APP-11\", \"status\": \"READY_FOR_REVIEW\", \"missing_or_unknown_fields\": [], \"estimated_monthly_cost\": 189.0, \"rationale\": \"All technical dimensions meet cloud compliance baselines. Estimated cloud run cost: $189.00/mo.\"}}",
+        "action": "declare_assessment",
+        "argument": {
+          "app_id": "APP-11",
+          "status": "READY_FOR_REVIEW",
+          "missing_or_unknown_fields": [],
+          "estimated_monthly_cost": 189.0,
+          "rationale": "All technical dimensions meet cloud compliance baselines. Estimated cloud run cost: $189.00/mo."
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Assessment verified and recorded.",
+        "check": "PASSED: All inspection gates completed and verified against ground truth.",
+        "status": "stop"
+      }
+    ]
+  },
+  {
+    "app_id": "APP-12",
+    "name": "Edge Feature Flag Router",
+    "owner": "Core Infrastructure",
+    "summary": {
+      "app_id": "APP-12",
+      "finished": true,
+      "stop_reason": "success",
+      "assessment": {
+        "app_id": "APP-12",
+        "status": "READY_FOR_REVIEW",
+        "missing_or_unknown_fields": [],
+        "estimated_monthly_cost": 218.75,
+        "rationale": "All technical dimensions meet cloud compliance baselines. Estimated cloud run cost: $218.75/mo."
+      },
+      "cost_estimate": {
+        "estimate_type": "STANDARD",
+        "is_minimum_estimate": false,
+        "cost_note": "Standard estimate based on complete technical and sizing specifications.",
+        "environment": "production",
+        "env_multiplier": 1.25,
+        "compute_monthly_usd": 165.0,
+        "database_monthly_usd": 53.75,
+        "total_monthly_usd": 218.75,
+        "range_monthly_usd": [
+          185.94,
+          251.56
+        ],
+        "annual_usd": 2625.0,
+        "missing_cost_info": [],
+        "extra_infra_info_needed": [],
+        "used_floor_defaults": {}
+      },
+      "inspected_dimensions": [
+        "estimate_cloud_cost",
+        "inspect_app_overview",
+        "inspect_database",
+        "inspect_dependencies",
+        "inspect_security"
+      ]
+    },
+    "trace": [
+      {
+        "step": 1,
+        "raw_reply": "{\"action\": \"inspect_app_overview\", \"argument\": {\"app_id\": \"APP-12\"}}",
+        "action": "inspect_app_overview",
+        "argument": {
+          "app_id": "APP-12"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Runtime: Go 1.22, Framework: Standard Library (net/http). Target runtime cloud support: True.",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 2,
+        "raw_reply": "{\"action\": \"inspect_dependencies\", \"argument\": {\"app_id\": \"APP-12\"}}",
+        "action": "inspect_dependencies",
+        "argument": {
+          "app_id": "APP-12"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Dependency manifest is empty (0 third-party packages declared).",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 3,
+        "raw_reply": "{\"action\": \"inspect_database\", \"argument\": {\"app_id\": \"APP-12\"}}",
+        "action": "inspect_database",
+        "argument": {
+          "app_id": "APP-12"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Database: MySQL v8.0. Direct managed cloud compatibility: True.",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 4,
+        "raw_reply": "{\"action\": \"inspect_security\", \"argument\": {\"app_id\": \"APP-12\"}}",
+        "action": "inspect_security",
+        "argument": {
+          "app_id": "APP-12"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Security specs: TLS=1.3, Auth=OIDC / OAuth2, SecretsClean=True. Issues: [].",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 5,
+        "raw_reply": "{\"action\": \"estimate_cloud_cost\", \"argument\": {\"app_id\": \"APP-12\"}}",
+        "action": "estimate_cloud_cost",
+        "argument": {
+          "app_id": "APP-12"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Estimated monthly cloud cost (production, 4x 1vCPU/2GB, 20GB DB): $218.75/mo (range $185.94-$251.56, compute=$165.00, db=$53.75, annual=$2625.00).",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 6,
+        "raw_reply": "{\"action\": \"declare_assessment\", \"argument\": {\"app_id\": \"APP-12\", \"status\": \"READY_FOR_REVIEW\", \"missing_or_unknown_fields\": [], \"estimated_monthly_cost\": 218.75, \"rationale\": \"All technical dimensions meet cloud compliance baselines. Estimated cloud run cost: $218.75/mo.\"}}",
+        "action": "declare_assessment",
+        "argument": {
+          "app_id": "APP-12",
+          "status": "READY_FOR_REVIEW",
+          "missing_or_unknown_fields": [],
+          "estimated_monthly_cost": 218.75,
+          "rationale": "All technical dimensions meet cloud compliance baselines. Estimated cloud run cost: $218.75/mo."
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Assessment verified and recorded.",
+        "check": "PASSED: All inspection gates completed and verified against ground truth.",
+        "status": "stop"
+      }
+    ]
+  },
+  {
+    "app_id": "APP-13",
+    "name": "Treasury Reconciliation API",
+    "owner": "Corporate Treasury",
+    "summary": {
+      "app_id": "APP-13",
+      "finished": true,
+      "stop_reason": "success",
+      "assessment": {
+        "app_id": "APP-13",
+        "status": "READY_FOR_REVIEW",
+        "missing_or_unknown_fields": [],
+        "estimated_monthly_cost": 761.25,
+        "rationale": "All technical dimensions meet cloud compliance baselines. Estimated cloud run cost: $761.25/mo."
+      },
+      "cost_estimate": {
+        "estimate_type": "STANDARD",
+        "is_minimum_estimate": false,
+        "cost_note": "Standard estimate based on complete technical and sizing specifications.",
+        "environment": "production",
+        "env_multiplier": 1.25,
+        "compute_monthly_usd": 630.0,
+        "database_monthly_usd": 131.25,
+        "total_monthly_usd": 761.25,
+        "range_monthly_usd": [
+          647.06,
+          875.44
+        ],
+        "annual_usd": 9135.0,
+        "missing_cost_info": [],
+        "extra_infra_info_needed": [],
+        "used_floor_defaults": {}
+      },
+      "inspected_dimensions": [
+        "estimate_cloud_cost",
+        "inspect_app_overview",
+        "inspect_database",
+        "inspect_dependencies",
+        "inspect_security"
+      ]
+    },
+    "trace": [
+      {
+        "step": 1,
+        "raw_reply": "{\"action\": \"inspect_app_overview\", \"argument\": {\"app_id\": \"APP-13\"}}",
+        "action": "inspect_app_overview",
+        "argument": {
+          "app_id": "APP-13"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Runtime: Java 21, Framework: Quarkus 3.8. Target runtime cloud support: True.",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 2,
+        "raw_reply": "{\"action\": \"inspect_dependencies\", \"argument\": {\"app_id\": \"APP-13\"}}",
+        "action": "inspect_dependencies",
+        "argument": {
+          "app_id": "APP-13"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Found 2 dependencies: ['quarkus-resteasy-reactive@3.8.2', 'flyway-core@10.10.0']. Blocked/legacy packages: [].",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 3,
+        "raw_reply": "{\"action\": \"inspect_database\", \"argument\": {\"app_id\": \"APP-13\"}}",
+        "action": "inspect_database",
+        "argument": {
+          "app_id": "APP-13"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Database: PostgreSQL v15.6. Direct managed cloud compatibility: True.",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 4,
+        "raw_reply": "{\"action\": \"inspect_security\", \"argument\": {\"app_id\": \"APP-13\"}}",
+        "action": "inspect_security",
+        "argument": {
+          "app_id": "APP-13"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Security specs: TLS=1.3, Auth=mTLS, SecretsClean=True. Issues: [].",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 5,
+        "raw_reply": "{\"action\": \"estimate_cloud_cost\", \"argument\": {\"app_id\": \"APP-13\"}}",
+        "action": "estimate_cloud_cost",
+        "argument": {
+          "app_id": "APP-13"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Estimated monthly cloud cost (production, 3x 4vCPU/16GB, 400GB DB): $761.25/mo (range $647.06-$875.44, compute=$630.00, db=$131.25, annual=$9135.00).",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 6,
+        "raw_reply": "{\"action\": \"declare_assessment\", \"argument\": {\"app_id\": \"APP-13\", \"status\": \"READY_FOR_REVIEW\", \"missing_or_unknown_fields\": [], \"estimated_monthly_cost\": 761.25, \"rationale\": \"All technical dimensions meet cloud compliance baselines. Estimated cloud run cost: $761.25/mo.\"}}",
+        "action": "declare_assessment",
+        "argument": {
+          "app_id": "APP-13",
+          "status": "READY_FOR_REVIEW",
+          "missing_or_unknown_fields": [],
+          "estimated_monthly_cost": 761.25,
+          "rationale": "All technical dimensions meet cloud compliance baselines. Estimated cloud run cost: $761.25/mo."
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Assessment verified and recorded.",
+        "check": "PASSED: All inspection gates completed and verified against ground truth.",
+        "status": "stop"
+      }
+    ]
+  },
+  {
+    "app_id": "APP-14",
+    "name": "Marketing Campaign CMS",
+    "owner": "Growth Marketing",
+    "summary": {
+      "app_id": "APP-14",
+      "finished": true,
+      "stop_reason": "success",
+      "assessment": {
+        "app_id": "APP-14",
+        "status": "NOT_READY",
+        "missing_or_unknown_fields": [],
+        "estimated_monthly_cost": 240.0,
+        "rationale": "Blocked by compliance/compatibility issues: Unsupported runtime: Node.js 14.x. Minimum baseline cost: $240.00/mo (additional infrastructure details needed for real cost)."
+      },
+      "cost_estimate": {
+        "estimate_type": "MINIMUM_BASELINE",
+        "is_minimum_estimate": true,
+        "cost_note": "Minimum baseline cost \u2014 extra infrastructure details are needed to estimate the real migration cost.",
+        "environment": "production",
+        "env_multiplier": 1.25,
+        "compute_monthly_usd": 165.0,
+        "database_monthly_usd": 75.0,
+        "total_monthly_usd": 240.0,
+        "range_monthly_usd": [
+          204.0,
+          276.0
+        ],
+        "annual_usd": 2880.0,
+        "missing_cost_info": [],
+        "extra_infra_info_needed": [
+          "Target VM/container host architecture & extended-support OS licensing for legacy runtime"
+        ],
+        "used_floor_defaults": {}
+      },
+      "inspected_dimensions": [
+        "estimate_cloud_cost",
+        "inspect_app_overview",
+        "inspect_database",
+        "inspect_dependencies",
+        "inspect_security"
+      ]
+    },
+    "trace": [
+      {
+        "step": 1,
+        "raw_reply": "{\"action\": \"inspect_app_overview\", \"argument\": {\"app_id\": \"APP-14\"}}",
+        "action": "inspect_app_overview",
+        "argument": {
+          "app_id": "APP-14"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Runtime: Node.js 14.x, Framework: Express 4.17. Target runtime cloud support: False.",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 2,
+        "raw_reply": "{\"action\": \"inspect_dependencies\", \"argument\": {\"app_id\": \"APP-14\"}}",
+        "action": "inspect_dependencies",
+        "argument": {
+          "app_id": "APP-14"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Found 2 dependencies: ['express@4.17.1', 'lodash@4.17.21']. Blocked/legacy packages: [].",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 3,
+        "raw_reply": "{\"action\": \"inspect_database\", \"argument\": {\"app_id\": \"APP-14\"}}",
+        "action": "inspect_database",
+        "argument": {
+          "app_id": "APP-14"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Database: PostgreSQL v15.4. Direct managed cloud compatibility: True.",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 4,
+        "raw_reply": "{\"action\": \"inspect_security\", \"argument\": {\"app_id\": \"APP-14\"}}",
+        "action": "inspect_security",
+        "argument": {
+          "app_id": "APP-14"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Security specs: TLS=1.2, Auth=OIDC / OAuth2, SecretsClean=True. Issues: [].",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 5,
+        "raw_reply": "{\"action\": \"estimate_cloud_cost\", \"argument\": {\"app_id\": \"APP-14\"}}",
+        "action": "estimate_cloud_cost",
+        "argument": {
+          "app_id": "APP-14"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Minimum baseline monthly cloud cost (production, 2x 2vCPU/4GB, 100GB DB): Min. $240.00/mo (compute=$165.00, db=$75.00, annual=$2880.00). Extra infrastructure info needed for real cost: Target VM/container host architecture & extended-support OS licensing for legacy runtime.",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 6,
+        "raw_reply": "{\"action\": \"declare_assessment\", \"argument\": {\"app_id\": \"APP-14\", \"status\": \"NOT_READY\", \"missing_or_unknown_fields\": [], \"estimated_monthly_cost\": 240.0, \"rationale\": \"Blocked by compliance/compatibility issues: Unsupported runtime: Node.js 14.x. Minimum baseline cost: $240.00/mo (additional infrastructure details needed for real cost).\"}}",
+        "action": "declare_assessment",
+        "argument": {
+          "app_id": "APP-14",
+          "status": "NOT_READY",
+          "missing_or_unknown_fields": [],
+          "estimated_monthly_cost": 240.0,
+          "rationale": "Blocked by compliance/compatibility issues: Unsupported runtime: Node.js 14.x. Minimum baseline cost: $240.00/mo (additional infrastructure details needed for real cost)."
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Assessment verified and recorded.",
+        "check": "PASSED: All inspection gates completed and verified against ground truth.",
+        "status": "stop"
+      }
+    ]
+  },
+  {
+    "app_id": "APP-15",
+    "name": "Vendor Invoice Signer",
+    "owner": "Accounts Payable",
+    "summary": {
+      "app_id": "APP-15",
+      "finished": true,
+      "stop_reason": "success",
+      "assessment": {
+        "app_id": "APP-15",
+        "status": "NOT_READY",
+        "missing_or_unknown_fields": [],
+        "estimated_monthly_cost": 294.38,
+        "rationale": "Blocked by compliance/compatibility issues: Blocked dependencies: ['pycrypto@2.6.1'], Hardcoded secrets detected. Minimum baseline cost: $294.38/mo (additional infrastructure details needed for real cost)."
+      },
+      "cost_estimate": {
+        "estimate_type": "MINIMUM_BASELINE",
+        "is_minimum_estimate": true,
+        "cost_note": "Minimum baseline cost \u2014 extra infrastructure details are needed to estimate the real migration cost.",
+        "environment": "production",
+        "env_multiplier": 1.25,
+        "compute_monthly_usd": 210.0,
+        "database_monthly_usd": 84.38,
+        "total_monthly_usd": 294.38,
+        "range_monthly_usd": [
+          250.22,
+          338.54
+        ],
+        "annual_usd": 3532.56,
+        "missing_cost_info": [],
+        "extra_infra_info_needed": [
+          "Specialized OS/COM host tier or refactoring staging infrastructure for blocked packages",
+          "Cloud Secrets Manager / KMS vault tier & secret-rotation automation footprint"
+        ],
+        "used_floor_defaults": {}
+      },
+      "inspected_dimensions": [
+        "estimate_cloud_cost",
+        "inspect_app_overview",
+        "inspect_database",
+        "inspect_dependencies",
+        "inspect_security"
+      ]
+    },
+    "trace": [
+      {
+        "step": 1,
+        "raw_reply": "{\"action\": \"inspect_app_overview\", \"argument\": {\"app_id\": \"APP-15\"}}",
+        "action": "inspect_app_overview",
+        "argument": {
+          "app_id": "APP-15"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Runtime: Python 3.11, Framework: FastAPI. Target runtime cloud support: True.",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 2,
+        "raw_reply": "{\"action\": \"inspect_dependencies\", \"argument\": {\"app_id\": \"APP-15\"}}",
+        "action": "inspect_dependencies",
+        "argument": {
+          "app_id": "APP-15"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Found 2 dependencies: ['pycrypto@2.6.1', 'fastapi@0.110.0']. Blocked/legacy packages: ['pycrypto@2.6.1'].",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 3,
+        "raw_reply": "{\"action\": \"inspect_database\", \"argument\": {\"app_id\": \"APP-15\"}}",
+        "action": "inspect_database",
+        "argument": {
+          "app_id": "APP-15"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Database: PostgreSQL v16.0. Direct managed cloud compatibility: True.",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 4,
+        "raw_reply": "{\"action\": \"inspect_security\", \"argument\": {\"app_id\": \"APP-15\"}}",
+        "action": "inspect_security",
+        "argument": {
+          "app_id": "APP-15"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Security specs: TLS=1.3, Auth=OAuth2 / JWT, SecretsClean=False. Issues: ['Hardcoded secrets detected in repository'].",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 5,
+        "raw_reply": "{\"action\": \"estimate_cloud_cost\", \"argument\": {\"app_id\": \"APP-15\"}}",
+        "action": "estimate_cloud_cost",
+        "argument": {
+          "app_id": "APP-15"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Minimum baseline monthly cloud cost (production, 2x 2vCPU/8GB, 150GB DB): Min. $294.38/mo (compute=$210.00, db=$84.38, annual=$3532.56). Extra infrastructure info needed for real cost: Specialized OS/COM host tier or refactoring staging infrastructure for blocked packages; Cloud Secrets Manager / KMS vault tier & secret-rotation automation footprint.",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 6,
+        "raw_reply": "{\"action\": \"declare_assessment\", \"argument\": {\"app_id\": \"APP-15\", \"status\": \"NOT_READY\", \"missing_or_unknown_fields\": [], \"estimated_monthly_cost\": 294.38, \"rationale\": \"Blocked by compliance/compatibility issues: Blocked dependencies: ['pycrypto@2.6.1'], Hardcoded secrets detected. Minimum baseline cost: $294.38/mo (additional infrastructure details needed for real cost).\"}}",
+        "action": "declare_assessment",
+        "argument": {
+          "app_id": "APP-15",
+          "status": "NOT_READY",
+          "missing_or_unknown_fields": [],
+          "estimated_monthly_cost": 294.38,
+          "rationale": "Blocked by compliance/compatibility issues: Blocked dependencies: ['pycrypto@2.6.1'], Hardcoded secrets detected. Minimum baseline cost: $294.38/mo (additional infrastructure details needed for real cost)."
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Assessment verified and recorded.",
+        "check": "PASSED: All inspection gates completed and verified against ground truth.",
+        "status": "stop"
+      }
+    ]
+  },
+  {
+    "app_id": "APP-16",
+    "name": "Core Banking Ledger Adapter",
+    "owner": "Core Banking",
+    "summary": {
+      "app_id": "APP-16",
+      "finished": true,
+      "stop_reason": "success",
+      "assessment": {
+        "app_id": "APP-16",
+        "status": "NOT_READY",
+        "missing_or_unknown_fields": [],
+        "estimated_monthly_cost": 1277.5,
+        "rationale": "Blocked by compliance/compatibility issues: Database not managed-cloud compatible: IBM DB2 v10.5, Legacy authentication: Basic Auth. Minimum baseline cost: $1277.50/mo (additional infrastructure details needed for real cost)."
+      },
+      "cost_estimate": {
+        "estimate_type": "MINIMUM_BASELINE",
+        "is_minimum_estimate": true,
+        "cost_note": "Minimum baseline cost \u2014 extra infrastructure details are needed to estimate the real migration cost.",
+        "environment": "production",
+        "env_multiplier": 1.25,
+        "compute_monthly_usd": 840.0,
+        "database_monthly_usd": 437.5,
+        "total_monthly_usd": 1277.5,
+        "range_monthly_usd": [
+          1085.88,
+          1469.12
+        ],
+        "annual_usd": 15330.0,
+        "missing_cost_info": [],
+        "extra_infra_info_needed": [
+          "Self-managed DB compute/IOPS sizing, commercial license (BYOL), HA replication & backup storage",
+          "Identity gateway / reverse proxy or Active Directory connector infrastructure"
+        ],
+        "used_floor_defaults": {}
+      },
+      "inspected_dimensions": [
+        "estimate_cloud_cost",
+        "inspect_app_overview",
+        "inspect_database",
+        "inspect_dependencies",
+        "inspect_security"
+      ]
+    },
+    "trace": [
+      {
+        "step": 1,
+        "raw_reply": "{\"action\": \"inspect_app_overview\", \"argument\": {\"app_id\": \"APP-16\"}}",
+        "action": "inspect_app_overview",
+        "argument": {
+          "app_id": "APP-16"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Runtime: Java 21, Framework: Spring Boot 3.2. Target runtime cloud support: True.",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 2,
+        "raw_reply": "{\"action\": \"inspect_dependencies\", \"argument\": {\"app_id\": \"APP-16\"}}",
+        "action": "inspect_dependencies",
+        "argument": {
+          "app_id": "APP-16"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Found 2 dependencies: ['spring-boot-starter-web@3.2.3', 'micrometer-core@1.12.3']. Blocked/legacy packages: [].",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 3,
+        "raw_reply": "{\"action\": \"inspect_database\", \"argument\": {\"app_id\": \"APP-16\"}}",
+        "action": "inspect_database",
+        "argument": {
+          "app_id": "APP-16"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Database: IBM DB2 v10.5. Direct managed cloud compatibility: False.",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 4,
+        "raw_reply": "{\"action\": \"inspect_security\", \"argument\": {\"app_id\": \"APP-16\"}}",
+        "action": "inspect_security",
+        "argument": {
+          "app_id": "APP-16"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Security specs: TLS=1.2, Auth=Basic Auth, SecretsClean=True. Issues: ['Legacy authentication protocol: Basic Auth'].",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 5,
+        "raw_reply": "{\"action\": \"estimate_cloud_cost\", \"argument\": {\"app_id\": \"APP-16\"}}",
+        "action": "estimate_cloud_cost",
+        "argument": {
+          "app_id": "APP-16"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Minimum baseline monthly cloud cost (production, 2x 8vCPU/32GB, 1000GB DB): Min. $1277.50/mo (compute=$840.00, db=$437.50, annual=$15330.00). Extra infrastructure info needed for real cost: Self-managed DB compute/IOPS sizing, commercial license (BYOL), HA replication & backup storage; Identity gateway / reverse proxy or Active Directory connector infrastructure.",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 6,
+        "raw_reply": "{\"action\": \"declare_assessment\", \"argument\": {\"app_id\": \"APP-16\", \"status\": \"NOT_READY\", \"missing_or_unknown_fields\": [], \"estimated_monthly_cost\": 1277.5, \"rationale\": \"Blocked by compliance/compatibility issues: Database not managed-cloud compatible: IBM DB2 v10.5, Legacy authentication: Basic Auth. Minimum baseline cost: $1277.50/mo (additional infrastructure details needed for real cost).\"}}",
+        "action": "declare_assessment",
+        "argument": {
+          "app_id": "APP-16",
+          "status": "NOT_READY",
+          "missing_or_unknown_fields": [],
+          "estimated_monthly_cost": 1277.5,
+          "rationale": "Blocked by compliance/compatibility issues: Database not managed-cloud compatible: IBM DB2 v10.5, Legacy authentication: Basic Auth. Minimum baseline cost: $1277.50/mo (additional infrastructure details needed for real cost)."
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Assessment verified and recorded.",
+        "check": "PASSED: All inspection gates completed and verified against ground truth.",
+        "status": "stop"
+      }
+    ]
+  },
+  {
+    "app_id": "APP-17",
+    "name": "Supplier Webhook Dispatcher",
+    "owner": "Procurement",
+    "summary": {
+      "app_id": "APP-17",
+      "finished": true,
+      "stop_reason": "success",
+      "assessment": {
+        "app_id": "APP-17",
+        "status": "NOT_READY",
+        "missing_or_unknown_fields": [],
+        "estimated_monthly_cost": 181.0,
+        "rationale": "Blocked by compliance/compatibility issues: Insecure TLS version: 1.1. Minimum baseline cost: $181.00/mo (additional infrastructure details needed for real cost)."
+      },
+      "cost_estimate": {
+        "estimate_type": "MINIMUM_BASELINE",
+        "is_minimum_estimate": true,
+        "cost_note": "Minimum baseline cost \u2014 extra infrastructure details are needed to estimate the real migration cost.",
+        "environment": "staging",
+        "env_multiplier": 1.0,
+        "compute_monthly_usd": 132.0,
+        "database_monthly_usd": 49.0,
+        "total_monthly_usd": 181.0,
+        "range_monthly_usd": [
+          153.85,
+          208.15
+        ],
+        "annual_usd": 2172.0,
+        "missing_cost_info": [],
+        "extra_infra_info_needed": [
+          "Managed load balancer / TLS 1.2+ termination proxy tier & certificate infrastructure"
+        ],
+        "used_floor_defaults": {}
+      },
+      "inspected_dimensions": [
+        "estimate_cloud_cost",
+        "inspect_app_overview",
+        "inspect_database",
+        "inspect_dependencies",
+        "inspect_security"
+      ]
+    },
+    "trace": [
+      {
+        "step": 1,
+        "raw_reply": "{\"action\": \"inspect_app_overview\", \"argument\": {\"app_id\": \"APP-17\"}}",
+        "action": "inspect_app_overview",
+        "argument": {
+          "app_id": "APP-17"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Runtime: Go 1.22, Framework: Gin. Target runtime cloud support: True.",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 2,
+        "raw_reply": "{\"action\": \"inspect_dependencies\", \"argument\": {\"app_id\": \"APP-17\"}}",
+        "action": "inspect_dependencies",
+        "argument": {
+          "app_id": "APP-17"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Found 2 dependencies: ['gin-gonic/gin@v1.9.1', 'stretchr/testify@v1.9.0']. Blocked/legacy packages: [].",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 3,
+        "raw_reply": "{\"action\": \"inspect_database\", \"argument\": {\"app_id\": \"APP-17\"}}",
+        "action": "inspect_database",
+        "argument": {
+          "app_id": "APP-17"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Database: MySQL v8.0. Direct managed cloud compatibility: True.",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 4,
+        "raw_reply": "{\"action\": \"inspect_security\", \"argument\": {\"app_id\": \"APP-17\"}}",
+        "action": "inspect_security",
+        "argument": {
+          "app_id": "APP-17"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Security specs: TLS=1.1, Auth=OAuth2 / JWT, SecretsClean=True. Issues: ['Insecure TLS version: 1.1'].",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 5,
+        "raw_reply": "{\"action\": \"estimate_cloud_cost\", \"argument\": {\"app_id\": \"APP-17\"}}",
+        "action": "estimate_cloud_cost",
+        "argument": {
+          "app_id": "APP-17"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Minimum baseline monthly cloud cost (staging, 2x 2vCPU/4GB, 60GB DB): Min. $181.00/mo (compute=$132.00, db=$49.00, annual=$2172.00). Extra infrastructure info needed for real cost: Managed load balancer / TLS 1.2+ termination proxy tier & certificate infrastructure.",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 6,
+        "raw_reply": "{\"action\": \"declare_assessment\", \"argument\": {\"app_id\": \"APP-17\", \"status\": \"NOT_READY\", \"missing_or_unknown_fields\": [], \"estimated_monthly_cost\": 181.0, \"rationale\": \"Blocked by compliance/compatibility issues: Insecure TLS version: 1.1. Minimum baseline cost: $181.00/mo (additional infrastructure details needed for real cost).\"}}",
+        "action": "declare_assessment",
+        "argument": {
+          "app_id": "APP-17",
+          "status": "NOT_READY",
+          "missing_or_unknown_fields": [],
+          "estimated_monthly_cost": 181.0,
+          "rationale": "Blocked by compliance/compatibility issues: Insecure TLS version: 1.1. Minimum baseline cost: $181.00/mo (additional infrastructure details needed for real cost)."
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Assessment verified and recorded.",
+        "check": "PASSED: All inspection gates completed and verified against ground truth.",
+        "status": "stop"
+      }
+    ]
+  },
+  {
+    "app_id": "APP-18",
+    "name": "SSO Session Proxy",
+    "owner": "Identity & Access",
+    "summary": {
+      "app_id": "APP-18",
+      "finished": true,
+      "stop_reason": "success",
+      "assessment": {
+        "app_id": "APP-18",
+        "status": "NEEDS_MORE_INFO",
+        "missing_or_unknown_fields": [
+          "security.auth_standard"
+        ],
+        "estimated_monthly_cost": 228.75,
+        "rationale": "Missing or unknown metadata: security.auth_standard. Minimum estimated cost: $228.75/mo (could change once missing data is provided)."
+      },
+      "cost_estimate": {
+        "estimate_type": "MINIMUM_ESTIMATE",
+        "is_minimum_estimate": true,
+        "cost_note": "Minimum estimated cost \u2014 could change once missing information is provided.",
+        "environment": "production",
+        "env_multiplier": 1.25,
+        "compute_monthly_usd": 165.0,
+        "database_monthly_usd": 63.75,
+        "total_monthly_usd": 228.75,
+        "range_monthly_usd": [
+          194.44,
+          263.06
+        ],
+        "annual_usd": 2745.0,
+        "missing_cost_info": [
+          "Security profile (security.auth_standard \u2014 affects KMS, WAF/TLS proxy, and IAM costs)"
+        ],
+        "extra_infra_info_needed": [],
+        "used_floor_defaults": {}
+      },
+      "inspected_dimensions": [
+        "estimate_cloud_cost",
+        "inspect_app_overview",
+        "inspect_database",
+        "inspect_dependencies",
+        "inspect_security"
+      ]
+    },
+    "trace": [
+      {
+        "step": 1,
+        "raw_reply": "{\"action\": \"inspect_app_overview\", \"argument\": {\"app_id\": \"APP-18\"}}",
+        "action": "inspect_app_overview",
+        "argument": {
+          "app_id": "APP-18"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Runtime: Node.js 20.x, Framework: Fastify. Target runtime cloud support: True.",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 2,
+        "raw_reply": "{\"action\": \"inspect_dependencies\", \"argument\": {\"app_id\": \"APP-18\"}}",
+        "action": "inspect_dependencies",
+        "argument": {
+          "app_id": "APP-18"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Found 2 dependencies: ['fastify@4.26.2', 'jose@5.2.3']. Blocked/legacy packages: [].",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 3,
+        "raw_reply": "{\"action\": \"inspect_database\", \"argument\": {\"app_id\": \"APP-18\"}}",
+        "action": "inspect_database",
+        "argument": {
+          "app_id": "APP-18"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Database: PostgreSQL v15.5. Direct managed cloud compatibility: True.",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 4,
+        "raw_reply": "{\"action\": \"inspect_security\", \"argument\": {\"app_id\": \"APP-18\"}}",
+        "action": "inspect_security",
+        "argument": {
+          "app_id": "APP-18"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Security specs partially missing: ['auth_standard']. Detected issues: [].",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 5,
+        "raw_reply": "{\"action\": \"estimate_cloud_cost\", \"argument\": {\"app_id\": \"APP-18\"}}",
+        "action": "estimate_cloud_cost",
+        "argument": {
+          "app_id": "APP-18"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Minimum estimated monthly cloud cost (production, 2x 2vCPU/4GB, 40GB DB): Min. $228.75/mo (subject to change; compute=$165.00, db=$63.75, annual=$2745.00). Missing info to refine cost: Security profile (security.auth_standard \u2014 affects KMS, WAF/TLS proxy, and IAM costs).",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 6,
+        "raw_reply": "{\"action\": \"declare_assessment\", \"argument\": {\"app_id\": \"APP-18\", \"status\": \"NEEDS_MORE_INFO\", \"missing_or_unknown_fields\": [\"security.auth_standard\"], \"estimated_monthly_cost\": 228.75, \"rationale\": \"Missing or unknown metadata: security.auth_standard. Minimum estimated cost: $228.75/mo (could change once missing data is provided).\"}}",
+        "action": "declare_assessment",
+        "argument": {
+          "app_id": "APP-18",
+          "status": "NEEDS_MORE_INFO",
+          "missing_or_unknown_fields": [
+            "security.auth_standard"
+          ],
+          "estimated_monthly_cost": 228.75,
+          "rationale": "Missing or unknown metadata: security.auth_standard. Minimum estimated cost: $228.75/mo (could change once missing data is provided)."
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Assessment verified and recorded.",
+        "check": "PASSED: All inspection gates completed and verified against ground truth.",
+        "status": "stop"
+      }
+    ]
+  },
+  {
+    "app_id": "APP-19",
+    "name": "Compliance Archive Search",
+    "owner": "Risk & Audit",
+    "summary": {
+      "app_id": "APP-19",
+      "finished": true,
+      "stop_reason": "success",
+      "assessment": {
+        "app_id": "APP-19",
+        "status": "NEEDS_MORE_INFO",
+        "missing_or_unknown_fields": [
+          "framework",
+          "database.version"
+        ],
+        "estimated_monthly_cost": 588.75,
+        "rationale": "Missing or unknown metadata: framework, database.version. Minimum estimated cost: $588.75/mo (could change once missing data is provided)."
+      },
+      "cost_estimate": {
+        "estimate_type": "MINIMUM_ESTIMATE",
+        "is_minimum_estimate": true,
+        "cost_note": "Minimum estimated cost \u2014 could change once missing information is provided.",
+        "environment": "production",
+        "env_multiplier": 1.25,
+        "compute_monthly_usd": 420.0,
+        "database_monthly_usd": 168.75,
+        "total_monthly_usd": 588.75,
+        "range_monthly_usd": [
+          500.44,
+          677.06
+        ],
+        "annual_usd": 7065.0,
+        "missing_cost_info": [
+          "Database version & managed-cloud eligibility (managed vs. self-hosted cost)",
+          "Framework specification (affects compute/container sizing)"
+        ],
+        "extra_infra_info_needed": [],
+        "used_floor_defaults": {}
+      },
+      "inspected_dimensions": [
+        "estimate_cloud_cost",
+        "inspect_app_overview",
+        "inspect_database",
+        "inspect_dependencies",
+        "inspect_security"
+      ]
+    },
+    "trace": [
+      {
+        "step": 1,
+        "raw_reply": "{\"action\": \"inspect_app_overview\", \"argument\": {\"app_id\": \"APP-19\"}}",
+        "action": "inspect_app_overview",
+        "argument": {
+          "app_id": "APP-19"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Record exists but runtime specifications are incomplete: runtime=Python 3.11, framework=None.",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 2,
+        "raw_reply": "{\"action\": \"inspect_dependencies\", \"argument\": {\"app_id\": \"APP-19\"}}",
+        "action": "inspect_dependencies",
+        "argument": {
+          "app_id": "APP-19"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Found 2 dependencies: ['sqlalchemy@2.0.28', 'httpx@0.27.0']. Blocked/legacy packages: [].",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 3,
+        "raw_reply": "{\"action\": \"inspect_database\", \"argument\": {\"app_id\": \"APP-19\"}}",
+        "action": "inspect_database",
+        "argument": {
+          "app_id": "APP-19"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Database configuration is unknown or lacks version/managed service support flags.",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 4,
+        "raw_reply": "{\"action\": \"inspect_security\", \"argument\": {\"app_id\": \"APP-19\"}}",
+        "action": "inspect_security",
+        "argument": {
+          "app_id": "APP-19"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Security specs: TLS=1.3, Auth=OAuth2 / JWT, SecretsClean=True. Issues: [].",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 5,
+        "raw_reply": "{\"action\": \"estimate_cloud_cost\", \"argument\": {\"app_id\": \"APP-19\"}}",
+        "action": "estimate_cloud_cost",
+        "argument": {
+          "app_id": "APP-19"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Minimum estimated monthly cloud cost (production, 2x 4vCPU/16GB, 600GB DB): Min. $588.75/mo (subject to change; compute=$420.00, db=$168.75, annual=$7065.00). Missing info to refine cost: Database version & managed-cloud eligibility (managed vs. self-hosted cost); Framework specification (affects compute/container sizing).",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 6,
+        "raw_reply": "{\"action\": \"declare_assessment\", \"argument\": {\"app_id\": \"APP-19\", \"status\": \"NEEDS_MORE_INFO\", \"missing_or_unknown_fields\": [\"framework\", \"database.version\"], \"estimated_monthly_cost\": 588.75, \"rationale\": \"Missing or unknown metadata: framework, database.version. Minimum estimated cost: $588.75/mo (could change once missing data is provided).\"}}",
+        "action": "declare_assessment",
+        "argument": {
+          "app_id": "APP-19",
+          "status": "NEEDS_MORE_INFO",
+          "missing_or_unknown_fields": [
+            "framework",
+            "database.version"
+          ],
+          "estimated_monthly_cost": 588.75,
+          "rationale": "Missing or unknown metadata: framework, database.version. Minimum estimated cost: $588.75/mo (could change once missing data is provided)."
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Assessment verified and recorded.",
+        "check": "PASSED: All inspection gates completed and verified against ground truth.",
+        "status": "stop"
+      }
+    ]
+  },
+  {
+    "app_id": "APP-20",
+    "name": "Legacy Payroll Batch Runner",
+    "owner": "Payroll Operations",
+    "summary": {
+      "app_id": "APP-20",
+      "finished": true,
+      "stop_reason": "success",
+      "assessment": {
+        "app_id": "APP-20",
+        "status": "NEEDS_MORE_INFO",
+        "missing_or_unknown_fields": [
+          "database.managed_cloud_supported",
+          "security.tls_version"
+        ],
+        "estimated_monthly_cost": 225.0,
+        "rationale": "Missing or unknown metadata: database.managed_cloud_supported, security.tls_version. Detected blockers also require attention: Unsupported runtime: Python 2.7, Blocked dependencies: ['pycrypto@2.6.1'], Hardcoded secrets detected. Minimum estimated cost: $225.00/mo (could change once missing data is provided)."
+      },
+      "cost_estimate": {
+        "estimate_type": "MINIMUM_ESTIMATE",
+        "is_minimum_estimate": true,
+        "cost_note": "Minimum estimated cost \u2014 could change once missing information is provided.",
+        "environment": "production",
+        "env_multiplier": 1.25,
+        "compute_monthly_usd": 165.0,
+        "database_monthly_usd": 60.0,
+        "total_monthly_usd": 225.0,
+        "range_monthly_usd": [
+          191.25,
+          258.75
+        ],
+        "annual_usd": 2700.0,
+        "missing_cost_info": [
+          "Infrastructure sizing: database storage (GB)",
+          "Database version & managed-cloud eligibility (managed vs. self-hosted cost)",
+          "Security profile (security.tls_version \u2014 affects KMS, WAF/TLS proxy, and IAM costs)"
+        ],
+        "extra_infra_info_needed": [],
+        "used_floor_defaults": {
+          "db_storage_gb": 20.0
+        }
+      },
+      "inspected_dimensions": [
+        "estimate_cloud_cost",
+        "inspect_app_overview",
+        "inspect_database",
+        "inspect_dependencies",
+        "inspect_security"
+      ]
+    },
+    "trace": [
+      {
+        "step": 1,
+        "raw_reply": "{\"action\": \"inspect_app_overview\", \"argument\": {\"app_id\": \"APP-20\"}}",
+        "action": "inspect_app_overview",
+        "argument": {
+          "app_id": "APP-20"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Runtime: Python 2.7, Framework: Celery 3.1. Target runtime cloud support: False.",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 2,
+        "raw_reply": "{\"action\": \"inspect_dependencies\", \"argument\": {\"app_id\": \"APP-20\"}}",
+        "action": "inspect_dependencies",
+        "argument": {
+          "app_id": "APP-20"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Found 1 dependencies: ['pycrypto@2.6.1']. Blocked/legacy packages: ['pycrypto@2.6.1'].",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 3,
+        "raw_reply": "{\"action\": \"inspect_database\", \"argument\": {\"app_id\": \"APP-20\"}}",
+        "action": "inspect_database",
+        "argument": {
+          "app_id": "APP-20"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Database configuration is unknown or lacks version/managed service support flags.",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 4,
+        "raw_reply": "{\"action\": \"inspect_security\", \"argument\": {\"app_id\": \"APP-20\"}}",
+        "action": "inspect_security",
+        "argument": {
+          "app_id": "APP-20"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Security specs partially missing: ['tls_version']. Detected issues: ['Hardcoded secrets detected in repository'].",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 5,
+        "raw_reply": "{\"action\": \"estimate_cloud_cost\", \"argument\": {\"app_id\": \"APP-20\"}}",
+        "action": "estimate_cloud_cost",
+        "argument": {
+          "app_id": "APP-20"
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Minimum estimated monthly cloud cost (production, 1x 4vCPU/8GB, 20GB DB): Min. $225.00/mo (subject to change; compute=$165.00, db=$60.00, annual=$2700.00). Missing info to refine cost: Infrastructure sizing: database storage (GB); Database version & managed-cloud eligibility (managed vs. self-hosted cost); Security profile (security.tls_version \u2014 affects KMS, WAF/TLS proxy, and IAM costs).",
+        "check": "Executed successfully (ok=True)",
+        "status": "continue"
+      },
+      {
+        "step": 6,
+        "raw_reply": "{\"action\": \"declare_assessment\", \"argument\": {\"app_id\": \"APP-20\", \"status\": \"NEEDS_MORE_INFO\", \"missing_or_unknown_fields\": [\"database.managed_cloud_supported\", \"security.tls_version\"], \"estimated_monthly_cost\": 225.0, \"rationale\": \"Missing or unknown metadata: database.managed_cloud_supported, security.tls_version. Detected blockers also require attention: Unsupported runtime: Python 2.7, Blocked dependencies: ['pycrypto@2.6.1'], Hardcoded secrets detected. Minimum estimated cost: $225.00/mo (could change once missing data is provided).\"}}",
+        "action": "declare_assessment",
+        "argument": {
+          "app_id": "APP-20",
+          "status": "NEEDS_MORE_INFO",
+          "missing_or_unknown_fields": [
+            "database.managed_cloud_supported",
+            "security.tls_version"
+          ],
+          "estimated_monthly_cost": 225.0,
+          "rationale": "Missing or unknown metadata: database.managed_cloud_supported, security.tls_version. Detected blockers also require attention: Unsupported runtime: Python 2.7, Blocked dependencies: ['pycrypto@2.6.1'], Hardcoded secrets detected. Minimum estimated cost: $225.00/mo (could change once missing data is provided)."
+        },
+        "parse_ok": true,
+        "validation_ok": true,
+        "observation": "Assessment verified and recorded.",
+        "check": "PASSED: All inspection gates completed and verified against ground truth.",
+        "status": "stop"
+      }
+    ]
+  }
+]
