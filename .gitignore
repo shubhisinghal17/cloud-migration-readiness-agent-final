@@ -3,6 +3,5 @@ __pycache__/
 ~$*
 *.mp4
 *.docx
-!Recording_Demonstration.mp4
 frontend/node_modules/
 .pytest_cache/
